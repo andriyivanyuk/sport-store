@@ -1,26 +1,646 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sport Store | Product</title>
+    <meta
+      name="description"
+      content="Детальна сторінка спортивного товару у форматі запиту від СпортМаркет."
+    />
+    <title>СпортМаркет | Кросівки Sprint Motion</title>
     <link rel="stylesheet" href="./styles/main.css" />
   </head>
   <body>
     <div class="page">
+      <header class="header">
+        <div class="header__container container">
+          <div class="header__top">
+            <button
+              class="header__action header__action--menu"
+              type="button"
+              aria-label="Відкрити меню навігації"
+            >
+              <span class="header__action-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 7H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 17H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <div class="header__brand">
+              <a
+                class="header__logo"
+                href="./index.html"
+                aria-label="СпортМаркет, перейти на головну"
+              >
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">СпортМаркет</span>
+              </a>
+            </div>
+
+            <div class="header__search">
+              <form class="header__search-form" action="#" role="search">
+                <label class="visually-hidden" for="product-search"
+                  >Пошук товарів</label
+                >
+                <input
+                  class="header__search-input"
+                  id="product-search"
+                  type="search"
+                  name="search"
+                  placeholder="Пошук екіпірування, взуття та аксесуарів"
+                />
+                <button
+                  class="header__search-button"
+                  type="submit"
+                  aria-label="Запустити пошук"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="6.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M16 16L20 20"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+
+            <div class="header__actions" aria-label="Дії в шапці сайту">
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Обране"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 20.5L4.8 13.6C2.9 11.7 2.9 8.6 4.8 6.7C6.6 4.9 9.5 4.8 11.4 6.4L12 6.9L12.6 6.4C14.5 4.8 17.4 4.9 19.2 6.7C21.1 8.6 21.1 11.7 19.2 13.6L12 20.5Z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <a
+                class="header__action"
+                href="./contacts.html"
+                aria-label="Профіль"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="12"
+                      cy="8"
+                      r="3.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M5 19C6.8 15.8 9.1 14.5 12 14.5C14.9 14.5 17.2 15.8 19 19"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Список запитів"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3.5 5H6L8.2 15H17.2L19.5 8H7.1"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="10" cy="18.5" r="1.2" fill="currentColor" />
+                    <circle cx="16.5" cy="18.5" r="1.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="header__action-badge">2</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="header__bottom">
+            <nav class="header__nav" aria-label="Основна навігація">
+              <ul class="header__nav-list">
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="header__nav-item">
+                  <a
+                    class="header__nav-link"
+                    href="./product.html"
+                    aria-current="page"
+                    >Новинки</a
+                  >
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./request.html"
+                    >Запит на підбір</a
+                  >
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
       <main class="page__main">
-        <section
-          class="page__section section-spacing"
-          aria-labelledby="product-page-title"
-        >
-          <div class="container">
-            <h1 id="product-page-title" class="section-title">Product Page</h1>
-            <p class="section-subtitle">
-              Starter template for future product detail implementation.
-            </p>
+        <section class="page__section section-spacing--compact product-page">
+          <div class="product-page__container container">
+            <nav class="product-page__breadcrumbs" aria-label="Хлібні крихти">
+              <a class="product-page__breadcrumb-link" href="./index.html"
+                >Головна</a
+              >
+              <span
+                class="product-page__breadcrumb-separator"
+                aria-hidden="true"
+                >/</span
+              >
+              <a class="product-page__breadcrumb-link" href="./catalog.html"
+                >Каталог</a
+              >
+              <span
+                class="product-page__breadcrumb-separator"
+                aria-hidden="true"
+                >/</span
+              >
+              <span class="product-page__breadcrumb-current"
+                >Кросівки Sprint Motion</span
+              >
+            </nav>
+
+            <div class="product-page__hero">
+              <section
+                class="product-gallery"
+                aria-labelledby="product-page-title"
+              >
+                <div class="product-gallery__main">
+                  <span class="product-gallery__badge">ХІТ</span>
+                  <div
+                    class="product-gallery__frame"
+                    id="product-image-1"
+                    aria-label="Кросівки Sprint Motion, основне фото"
+                  >
+                    <span class="product-gallery__mark">SPRINT</span>
+                  </div>
+                </div>
+
+                <div
+                  class="product-gallery__thumbs"
+                  aria-label="Мініатюри товару"
+                >
+                  <a
+                    class="product-gallery__thumb product-gallery__thumb--active"
+                    href="#product-image-1"
+                    aria-label="Основний вигляд"
+                  >
+                    <span class="product-gallery__thumb-mark">RUN</span>
+                  </a>
+                  <a
+                    class="product-gallery__thumb"
+                    href="#product-image-1"
+                    aria-label="Вигляд збоку"
+                  >
+                    <span class="product-gallery__thumb-mark">SIDE</span>
+                  </a>
+                  <a
+                    class="product-gallery__thumb"
+                    href="#product-image-1"
+                    aria-label="Підошва"
+                  >
+                    <span class="product-gallery__thumb-mark">SOLE</span>
+                  </a>
+                  <a
+                    class="product-gallery__thumb"
+                    href="#product-image-1"
+                    aria-label="Деталі матеріалу"
+                  >
+                    <span class="product-gallery__thumb-mark">TECH</span>
+                  </a>
+                </div>
+              </section>
+
+              <aside
+                class="product-summary"
+                aria-labelledby="product-page-title"
+              >
+                <div class="product-summary__inner">
+                  <p class="product-summary__eyebrow accent-text">
+                    БІГОВЕ ВЗУТТЯ
+                  </p>
+                  <h1 id="product-page-title" class="product-summary__title">
+                    Кросівки Sprint Motion
+                  </h1>
+
+                  <div class="product-summary__price">
+                    <span class="product-summary__price-old">5 490 грн</span>
+                    <span class="product-summary__price-current"
+                      >4 790 грн</span
+                    >
+                  </div>
+
+                  <p class="product-summary__text">
+                    Легка модель для щоденних пробіжок, темпових тренувань і
+                    активного міського ритму. Забезпечує стабільну амортизацію,
+                    комфортну посадку та впевнений перекат на асфальті.
+                  </p>
+
+                  <ul class="product-summary__features">
+                    <li>Дихаючий верх із щільною посадкою по стопі</li>
+                    <li>Амортизуюча піна для довших дистанцій</li>
+                    <li>Зносостійка підошва для міських покриттів</li>
+                    <li>Оптимальний баланс ваги та підтримки</li>
+                  </ul>
+
+                  <div class="product-summary__actions">
+                    <a
+                      class="button button--primary button--full"
+                      href="./request.html"
+                      >ЗАЛИШИТИ ЗАПИТ</a
+                    >
+                    <a
+                      class="button button--secondary button--full"
+                      href="./contacts.html"
+                      >ОТРИМАТИ КОНСУЛЬТАЦІЮ</a
+                    >
+                  </div>
+
+                  <div
+                    class="product-summary__meta"
+                    aria-label="Додаткова інформація"
+                  >
+                    <div class="product-summary__meta-item">
+                      <span class="product-summary__meta-label">Наявність</span>
+                      <span class="product-summary__meta-value"
+                        >Уточнюємо під запит</span
+                      >
+                    </div>
+                    <div class="product-summary__meta-item">
+                      <span class="product-summary__meta-label">Підбір</span>
+                      <span class="product-summary__meta-value"
+                        >За розміром і сценарієм бігу</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+            <div class="product-page__details">
+              <section
+                class="product-section product-copy"
+                aria-labelledby="product-description-title"
+              >
+                <div class="product-section__header">
+                  <p class="section-subtitle accent-text">Опис товару</p>
+                  <h2 id="product-description-title" class="section-title">
+                    Створені для регулярного темпу і впевненого руху
+                  </h2>
+                </div>
+
+                <div class="product-copy__content">
+                  <p>
+                    Sprint Motion орієнтовані на спортсменів і активних
+                    користувачів, яким потрібне універсальне бігове взуття для
+                    щоденних тренувань. Верх моделі добре вентилюється та щільно
+                    охоплює стопу без відчуття надмірного тиску.
+                  </p>
+                  <p>
+                    Проміжна підошва м’яко поглинає навантаження під час
+                    приземлення та допомагає підтримувати стабільний ритм на
+                    коротких і середніх дистанціях. Завдяки збалансованій
+                    геометрії модель підходить як для ранкових пробіжок, так і
+                    для динамічних тренувальних сесій у місті.
+                  </p>
+                  <p>
+                    Якщо ви не впевнені у розмірі, типі посадки чи призначенні,
+                    достатньо залишити запит. Менеджер допоможе підібрати
+                    відповідну конфігурацію під ваш темп, вагу та покриття, на
+                    якому ви тренуєтесь найчастіше.
+                  </p>
+                </div>
+              </section>
+
+              <section
+                class="product-section product-specs"
+                aria-labelledby="product-specs-title"
+              >
+                <div class="product-section__header">
+                  <p class="section-subtitle accent-text">Характеристики</p>
+                  <h2 id="product-specs-title" class="section-title">
+                    Ключові параметри
+                  </h2>
+                </div>
+
+                <dl class="product-specs__list">
+                  <div class="product-specs__item">
+                    <dt>Тип</dt>
+                    <dd>Бігові кросівки для асфальту</dd>
+                  </div>
+                  <div class="product-specs__item">
+                    <dt>Матеріал верху</dt>
+                    <dd>Інженерна сітка з термопідсиленням</dd>
+                  </div>
+                  <div class="product-specs__item">
+                    <dt>Підошва</dt>
+                    <dd>Амортизуюча піна EVA + гумове покриття</dd>
+                  </div>
+                  <div class="product-specs__item">
+                    <dt>Призначення</dt>
+                    <dd>Щоденні пробіжки, темпові тренування, місто</dd>
+                  </div>
+                  <div class="product-specs__item">
+                    <dt>Посадка</dt>
+                    <dd>Стандартна, з підтримкою середньої частини стопи</dd>
+                  </div>
+                  <div class="product-specs__item">
+                    <dt>Підбір</dt>
+                    <dd>Розмір і сценарій використання уточнюються в запиті</dd>
+                  </div>
+                </dl>
+              </section>
+            </div>
+
+            <section
+              class="product-related"
+              aria-labelledby="related-products-title"
+            >
+              <div class="product-section__header">
+                <p class="section-subtitle accent-text">Рекомендації</p>
+                <h2 id="related-products-title" class="section-title">
+                  СХОЖІ ТОВАРИ
+                </h2>
+              </div>
+
+              <div
+                class="product-related__grid catalog-products catalog-products--grid"
+              >
+                <article class="product-card product-card--grid">
+                  <div class="product-card__media">
+                    <span class="product-card__badge">НОВИНКА</span>
+                    <div
+                      class="product-card__image"
+                      aria-label="Рукавички для тренувань"
+                    >
+                      ЗАЛ
+                    </div>
+                  </div>
+                  <div class="product-card__content">
+                    <p class="product-card__meta">Рукавички для тренувань</p>
+                    <h3 class="product-card__title">Рукавички Power Grip</h3>
+                    <p class="product-card__text">
+                      Захист долоні, надійний хват і комфорт під час силових та
+                      функціональних навантажень.
+                    </p>
+                    <div class="product-card__price">
+                      <span class="product-card__price-current">1 190 грн</span>
+                    </div>
+                    <div class="product-card__actions">
+                      <a
+                        class="button button--primary button--full"
+                        href="./request.html"
+                        >ЗАЛИШИТИ ЗАПИТ</a
+                      >
+                      <a
+                        class="button button--ghost button--full"
+                        href="./product.html"
+                        >ДЕТАЛЬНІШЕ</a
+                      >
+                    </div>
+                  </div>
+                </article>
+
+                <article class="product-card product-card--grid">
+                  <div class="product-card__media">
+                    <span
+                      class="product-card__badge product-card__badge--accent"
+                      >ХІТ</span
+                    >
+                    <div class="product-card__image" aria-label="Велошолом">
+                      ВЕЛО
+                    </div>
+                  </div>
+                  <div class="product-card__content">
+                    <p class="product-card__meta">Велошолом</p>
+                    <h3 class="product-card__title">Велошолом Aero Line</h3>
+                    <p class="product-card__text">
+                      Аеродинамічна модель для міських поїздок, шосе і
+                      регулярних тренувальних заїздів.
+                    </p>
+                    <div class="product-card__price">
+                      <span class="product-card__price-current">2 990 грн</span>
+                    </div>
+                    <div class="product-card__actions">
+                      <a
+                        class="button button--primary button--full"
+                        href="./request.html"
+                        >ЗАЛИШИТИ ЗАПИТ</a
+                      >
+                      <a
+                        class="button button--ghost button--full"
+                        href="./product.html"
+                        >ДЕТАЛЬНІШЕ</a
+                      >
+                    </div>
+                  </div>
+                </article>
+
+                <article class="product-card product-card--grid">
+                  <div class="product-card__media">
+                    <span class="product-card__badge">АКЦІЯ</span>
+                    <div
+                      class="product-card__image"
+                      aria-label="Туристичний рюкзак"
+                    >
+                      ТУР
+                    </div>
+                  </div>
+                  <div class="product-card__content">
+                    <p class="product-card__meta">Туристичний рюкзак</p>
+                    <h3 class="product-card__title">Рюкзак Trail Vector 32L</h3>
+                    <p class="product-card__text">
+                      Продуманий об’єм і зручна організація для одноденних
+                      походів, трекінгу та активних виїздів.
+                    </p>
+                    <div class="product-card__price">
+                      <span class="product-card__price-old">4 850 грн</span>
+                      <span class="product-card__price-current">4 290 грн</span>
+                    </div>
+                    <div class="product-card__actions">
+                      <a
+                        class="button button--primary button--full"
+                        href="./request.html"
+                        >ЗАЛИШИТИ ЗАПИТ</a
+                      >
+                      <a
+                        class="button button--ghost button--full"
+                        href="./product.html"
+                        >ДЕТАЛЬНІШЕ</a
+                      >
+                    </div>
+                  </div>
+                </article>
+
+                <article class="product-card product-card--grid">
+                  <div class="product-card__media">
+                    <span class="product-card__badge">НОВИНКА</span>
+                    <div
+                      class="product-card__image"
+                      aria-label="Пляшка для води"
+                    >
+                      HYDRO
+                    </div>
+                  </div>
+                  <div class="product-card__content">
+                    <p class="product-card__meta">Пляшка для води</p>
+                    <h3 class="product-card__title">Пляшка Hydro Sport 750</h3>
+                    <p class="product-card__text">
+                      Легка спортивна пляшка для тренувань у залі, пробіжок і
+                      щоденного режиму гідратації.
+                    </p>
+                    <div class="product-card__price">
+                      <span class="product-card__price-old">790 грн</span>
+                      <span class="product-card__price-current">590 грн</span>
+                    </div>
+                    <div class="product-card__actions">
+                      <a
+                        class="button button--primary button--full"
+                        href="./request.html"
+                        >ЗАЛИШИТИ ЗАПИТ</a
+                      >
+                      <a
+                        class="button button--ghost button--full"
+                        href="./product.html"
+                        >ДЕТАЛЬНІШЕ</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </section>
           </div>
         </section>
       </main>
+
+      <footer class="footer">
+        <div class="footer__container container">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <a class="footer__logo" href="./index.html">СпортМаркет</a>
+              <p class="footer__text">
+                Магазин спортивного одягу, взуття та екіпірування у форматі
+                запиту. Допомагаємо швидко знайти потрібний товар і підібрати
+                рішення під ваші задачі.
+              </p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навігація в підвалі сайту">
+              <p class="footer__nav-title">Навігація</p>
+              <ul class="footer__nav-list">
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./product.html">Новинки</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./request.html"
+                    >Залишити запит</a
+                  >
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+
+            <div class="footer__contacts">
+              <p class="footer__contacts-title">Контакти</p>
+              <ul class="footer__contacts-list">
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="tel:+380671112233"
+                    >+380 67 111 22 33</a
+                  >
+                </li>
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="mailto:hello@sportmarket.ua"
+                    >hello@sportmarket.ua</a
+                  >
+                </li>
+                <li class="footer__contacts-item">Київ, Україна</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p class="footer__copy">
+              © 2026 СпортМаркет. Спортивні товари та підбір на запит.
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
 
     <script src="./js/main.js"></script>

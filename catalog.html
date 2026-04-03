@@ -210,18 +210,6 @@
           aria-labelledby="catalog-page-title"
         >
           <div class="catalog-page__container container">
-            <div class="catalog-page__intro">
-              <p class="section-subtitle accent-text">Каталог спорядження</p>
-              <h1 id="catalog-page-title" class="section-title">
-                Каталог товарів
-              </h1>
-              <p>
-                Добірка спортивного одягу, екіпірування та аксесуарів у форматі
-                запиту. Обирайте категорію, налаштовуйте фільтри та залишайте
-                звернення на потрібний товар.
-              </p>
-            </div>
-
             <div class="catalog-page__layout">
               <aside class="catalog-page__sidebar">
                 <div class="catalog-sidebar">
@@ -338,6 +326,20 @@
               </aside>
 
               <div class="catalog-page__content">
+                <div class="catalog-page__intro">
+                  <p class="section-subtitle accent-text">
+                    Каталог спорядження
+                  </p>
+                  <h1 id="catalog-page-title" class="section-title">
+                    Каталог товарів
+                  </h1>
+                  <p>
+                    Добірка спортивного одягу, екіпірування та аксесуарів у
+                    форматі запиту. Обирайте категорію, налаштовуйте фільтри та
+                    залишайте звернення на потрібний товар.
+                  </p>
+                </div>
+
                 <div class="catalog-toolbar">
                   <div class="catalog-toolbar__view">
                     <div
@@ -739,23 +741,51 @@
                         class="catalog-pagination__link catalog-pagination__link--active"
                         href="#"
                         aria-current="page"
+                        aria-label="Сторінка 1"
                         >1</a
                       >
                     </li>
                     <li class="catalog-pagination__item">
-                      <a class="catalog-pagination__link" href="#">2</a>
+                      <a
+                        class="catalog-pagination__link"
+                        href="#"
+                        aria-label="Сторінка 2"
+                        >2</a
+                      >
                     </li>
                     <li class="catalog-pagination__item">
-                      <a class="catalog-pagination__link" href="#">3</a>
+                      <a
+                        class="catalog-pagination__link"
+                        href="#"
+                        aria-label="Сторінка 3"
+                        >3</a
+                      >
                     </li>
                     <li class="catalog-pagination__item">
-                      <a class="catalog-pagination__link" href="#">4</a>
+                      <a
+                        class="catalog-pagination__link"
+                        href="#"
+                        aria-label="Сторінка 4"
+                        >4</a
+                      >
+                    </li>
+                    <li class="catalog-pagination__item" aria-hidden="true">
+                      <span class="catalog-pagination__dots">...</span>
+                    </li>
+                    <li class="catalog-pagination__item">
+                      <a
+                        class="catalog-pagination__link"
+                        href="#"
+                        aria-label="Сторінка 12"
+                        >12</a
+                      >
                     </li>
                     <li class="catalog-pagination__item">
                       <a
                         class="catalog-pagination__link catalog-pagination__link--next"
                         href="#"
-                        >Наступна</a
+                        aria-label="Наступна сторінка"
+                        >Наступна <span aria-hidden="true">→</span></a
                       >
                     </li>
                   </ul>
