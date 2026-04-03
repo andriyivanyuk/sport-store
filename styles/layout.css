@@ -1,0 +1,36 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page__main {
+  flex: 1 1 auto;
+}
+
+.page__section {
+  position: relative;
+}
+
+.container {
+  width: min(100% - (var(--container-gutter) * 2), var(--container-width));
+  margin-inline: auto;
+}
+
+.section-spacing {
+  padding-block: var(--section-space);
+}
+
+.section-spacing--compact {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.section-spacing--tight {
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (max-width: 48rem) {
+  .container {
+    width: min(100% - 2rem, var(--container-width));
+  }
+}

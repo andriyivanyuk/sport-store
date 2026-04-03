@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sport Store UI foundation for a request-based storefront."
+    />
+    <title>СпортМаркет | Головна</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header__container container">
+          <div class="header__top">
+            <button
+              class="header__action header__action--menu"
+              type="button"
+              aria-label="Відкрити меню навігації"
+            >
+              <span class="header__action-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 7H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 17H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <div class="header__brand">
+              <a
+                class="header__logo"
+                href="./index.html"
+                aria-label="СпортМаркет, перейти на головну"
+              >
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">СпортМаркет</span>
+              </a>
+            </div>
+
+            <div class="header__search">
+              <form class="header__search-form" action="#" role="search">
+                <label class="visually-hidden" for="header-search"
+                  >Пошук товарів</label
+                >
+                <input
+                  class="header__search-input"
+                  id="header-search"
+                  type="search"
+                  name="search"
+                  placeholder="Пошук екіпірування, взуття та одягу"
+                />
+                <button
+                  class="header__search-button"
+                  type="submit"
+                  aria-label="Запустити пошук"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="6.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M16 16L20 20"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+
+            <div class="header__actions" aria-label="Дії в шапці сайту">
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Обране"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 20.5L4.8 13.6C2.9 11.7 2.9 8.6 4.8 6.7C6.6 4.9 9.5 4.8 11.4 6.4L12 6.9L12.6 6.4C14.5 4.8 17.4 4.9 19.2 6.7C21.1 8.6 21.1 11.7 19.2 13.6L12 20.5Z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <a
+                class="header__action"
+                href="./contacts.html"
+                aria-label="Профіль"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="12"
+                      cy="8"
+                      r="3.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M5 19C6.8 15.8 9.1 14.5 12 14.5C14.9 14.5 17.2 15.8 19 19"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Список запитів"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3.5 5H6L8.2 15H17.2L19.5 8H7.1"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="10" cy="18.5" r="1.2" fill="currentColor" />
+                    <circle cx="16.5" cy="18.5" r="1.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="header__action-badge">2</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="header__bottom">
+            <nav class="header__nav" aria-label="Основна навігація">
+              <ul class="header__nav-list">
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./product.html">Новинки</a>
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./request.html"
+                    >Запит на підбір</a
+                  >
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main class="page__main">
+        <section class="hero page__section" aria-labelledby="hero-title">
+          <div class="hero__container container">
+            <div class="hero__content">
+              <p class="hero__eyebrow">СПОРТИВНЕ СПОРЯДЖЕННЯ НА ЗАПИТ</p>
+              <h1 id="hero-title" class="hero__title">
+                ПІДБЕРЕМО СПОРТИВНЕ СПОРЯДЖЕННЯ ПІД ВАШІ ЗАДАЧІ
+              </h1>
+              <p class="hero__text">
+                Допоможемо обрати екіпірування для залу, бігу, туризму та інших
+                активностей. Швидко підберемо рішення під ваш бюджет, рівень і
+                формат тренувань.
+              </p>
+              <div class="hero__actions">
+                <a class="button button--primary" href="./request.html"
+                  >ЗАЛИШИТИ ЗАПИТ</a
+                >
+                <a class="button button--secondary" href="./catalog.html"
+                  >ПЕРЕЙТИ В КАТАЛОГ</a
+                >
+              </div>
+              <div class="hero__features" aria-label="Переваги магазину">
+                <div class="hero__feature">ШВИДКИЙ ПІДБІР</div>
+                <div class="hero__feature">ПІДТРИМКА ЕКСПЕРТА</div>
+                <div class="hero__feature">ТОВАР ПІД ЗАПИТ</div>
+              </div>
+            </div>
+
+            <div class="hero__visual" aria-hidden="true">
+              <div class="hero__badge">ПІДБІР ДЛЯ РІЗНИХ АКТИВНОСТЕЙ</div>
+              <div class="hero__image"></div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="categories page__section section-spacing--compact"
+          aria-labelledby="categories-title"
+        >
+          <div class="categories__container container">
+            <div class="categories__header">
+              <h2 id="categories-title" class="categories__title">Категорії</h2>
+            </div>
+
+            <div class="categories__grid">
+              <div class="categories__item">
+                <a class="categories__card" href="./catalog.html">
+                  <span class="categories__icon" aria-hidden="true">01</span>
+                  <span class="categories__name">Тренажерний зал</span>
+                </a>
+              </div>
+              <div class="categories__item">
+                <a class="categories__card" href="./catalog.html">
+                  <span class="categories__icon" aria-hidden="true">02</span>
+                  <span class="categories__name">Біг</span>
+                </a>
+              </div>
+              <div class="categories__item">
+                <a class="categories__card" href="./catalog.html">
+                  <span class="categories__icon" aria-hidden="true">03</span>
+                  <span class="categories__name">Велоспорт</span>
+                </a>
+              </div>
+              <div class="categories__item">
+                <a class="categories__card" href="./catalog.html">
+                  <span class="categories__icon" aria-hidden="true">04</span>
+                  <span class="categories__name">Туризм</span>
+                </a>
+              </div>
+              <div class="categories__item">
+                <a class="categories__card" href="./catalog.html">
+                  <span class="categories__icon" aria-hidden="true">05</span>
+                  <span class="categories__name">Командні види спорту</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="page__section section-spacing--tight"
+          aria-labelledby="ui-kit-demo-title"
+        >
+          <div class="container">
+            <div class="ui-kit-demo">
+              <div class="ui-kit-demo__header">
+                <p class="section-subtitle accent-text">Системні елементи</p>
+                <h2 id="ui-kit-demo-title" class="section-title">
+                  UI Kit Demo
+                </h2>
+              </div>
+
+              <div class="ui-kit-demo__grid">
+                <div class="ui-kit-demo__block">
+                  <p class="ui-kit-demo__label">Кнопки</p>
+                  <div class="ui-kit-demo__actions">
+                    <button class="button button--primary" type="button">
+                      Основна
+                    </button>
+                    <button class="button button--secondary" type="button">
+                      Додаткова
+                    </button>
+                    <button class="button button--ghost" type="button">
+                      Ghost
+                    </button>
+                  </div>
+                </div>
+
+                <div class="ui-kit-demo__block">
+                  <p class="ui-kit-demo__label">Поля форми</p>
+                  <div class="form-field">
+                    <label class="form-field__label" for="demo-name"
+                      >Ім'я</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="demo-name"
+                      type="text"
+                      placeholder="Ваше ім'я"
+                    />
+                  </div>
+                  <div class="form-field">
+                    <label class="form-field__label" for="demo-sort"
+                      >Сортувати</label
+                    >
+                    <select class="form-field__control select" id="demo-sort">
+                      <option>Популярні</option>
+                      <option>Новинки</option>
+                      <option>За запитом</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-field__label" for="demo-comment"
+                      >Коментар</label
+                    >
+                    <textarea
+                      class="form-field__control textarea"
+                      id="demo-comment"
+                      rows="4"
+                      placeholder="Опишіть, яке спорядження вас цікавить"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="ui-kit-demo__block">
+                  <p class="ui-kit-demo__label">Перемикачі</p>
+                  <label class="checkbox">
+                    <input class="checkbox__input" type="checkbox" checked />
+                    <span class="checkbox__box" aria-hidden="true"></span>
+                    <span class="checkbox__label">Лише в наявності</span>
+                  </label>
+                  <label class="radio">
+                    <input
+                      class="radio__input"
+                      type="radio"
+                      name="demo-view"
+                      checked
+                    />
+                    <span class="radio__dot" aria-hidden="true"></span>
+                    <span class="radio__label">Популярні</span>
+                  </label>
+                </div>
+
+                <div class="ui-kit-demo__block">
+                  <p class="ui-kit-demo__label">Контроли каталогу</p>
+                  <div class="ui-kit-demo__toolbar">
+                    <span class="counter-label">Показано: 15</span>
+                    <div
+                      class="view-toggle"
+                      role="group"
+                      aria-label="Перемикання вигляду"
+                    >
+                      <button
+                        class="view-toggle__button view-toggle__button--active"
+                        type="button"
+                      >
+                        Плитка
+                      </button>
+                      <button class="view-toggle__button" type="button">
+                        Список
+                      </button>
+                    </div>
+                  </div>
+                  <div class="sort-control">
+                    <label class="sort-control__label" for="demo-toolbar-sort"
+                      >Сортувати</label
+                    >
+                    <select class="sort-control__select" id="demo-toolbar-sort">
+                      <option>Популярні</option>
+                      <option>Новинки</option>
+                      <option>За категорією</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="ui-kit-demo__block ui-kit-demo__block--wide">
+                  <p class="ui-kit-demo__label">Фільтр ціни</p>
+                  <div class="filter-group price-filter">
+                    <div class="filter-group__header">
+                      <h3 class="filter-group__title">ЦІНА</h3>
+                    </div>
+                    <div class="filter-group__body">
+                      <div class="price-filter__inputs">
+                        <input
+                          class="price-filter__input input"
+                          type="number"
+                          value="1000"
+                          aria-label="Мінімальна ціна"
+                        />
+                        <input
+                          class="price-filter__input input"
+                          type="number"
+                          value="5000"
+                          aria-label="Максимальна ціна"
+                        />
+                      </div>
+                      <div class="price-filter__range">
+                        <div class="price-filter__range-wrapper">
+                          <div
+                            class="price-filter__range-track"
+                            aria-hidden="true"
+                          ></div>
+                          <div
+                            class="price-filter__range-progress"
+                            aria-hidden="true"
+                          ></div>
+                          <input
+                            class="price-filter__range-input price-filter__range-input--min"
+                            type="range"
+                            min="0"
+                            max="10000"
+                            step="100"
+                            value="1000"
+                            aria-label="Мінімальна ціна на повзунку"
+                          />
+                          <input
+                            class="price-filter__range-input price-filter__range-input--max"
+                            type="range"
+                            min="0"
+                            max="10000"
+                            step="100"
+                            value="5000"
+                            aria-label="Максимальна ціна на повзунку"
+                          />
+                        </div>
+                      </div>
+                      <div class="price-filter__actions">
+                        <button class="button button--secondary" type="button">
+                          ОНОВИТИ
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__container container">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <a class="footer__logo" href="./index.html">СпортМаркет</a>
+              <p class="footer__text">
+                Магазин спортивного одягу, взуття та екіпірування у форматі
+                запиту. Допомагаємо швидко знайти потрібний товар і підібрати
+                рішення під ваші задачі.
+              </p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навігація в підвалі сайту">
+              <p class="footer__nav-title">Навігація</p>
+              <ul class="footer__nav-list">
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./product.html">Новинки</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./request.html"
+                    >Залишити запит</a
+                  >
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+
+            <div class="footer__contacts">
+              <p class="footer__contacts-title">Контакти</p>
+              <ul class="footer__contacts-list">
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="tel:+380671112233"
+                    >+380 67 111 22 33</a
+                  >
+                </li>
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="mailto:hello@sportmarket.ua"
+                    >hello@sportmarket.ua</a
+                  >
+                </li>
+                <li class="footer__contacts-item">Київ, Україна</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p class="footer__copy">
+              © 2026 СпортМаркет. Спортивні товари та підбір на запит.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

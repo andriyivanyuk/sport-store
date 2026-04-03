@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+
+  --font-family-base: "Bahnschrift", "Arial Narrow", "Segoe UI", sans-serif;
+
+  --color-bg: #05080c;
+  --color-bg-alt: #0a1016;
+  --color-surface: #111922;
+  --color-surface-elevated: #17222d;
+  --color-surface-strong: #213140;
+  --color-text: #f4f8fc;
+  --color-text-muted: #8b98a6;
+  --color-accent: #00f08a;
+  --color-accent-strong: #00ff9c;
+  --color-accent-soft: rgba(0, 240, 138, 0.14);
+  --color-accent-glow: rgba(0, 240, 138, 0.32);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+  --color-overlay: rgba(5, 8, 12, 0.8);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 6rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 1rem 2.5rem rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 1.5rem 3.5rem rgba(0, 0, 0, 0.34);
+  --shadow-accent: 0 0 1.75rem rgba(0, 240, 138, 0.18);
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.5rem;
+  --text-3xl: 3.75rem;
+
+  --text-display: clamp(3rem, 6vw, 5.5rem);
+  --text-title: clamp(1.75rem, 3.2vw, 3rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+
+  --line-height-tight: 1;
+  --line-height-base: 1.6;
+
+  --transition-fast: 0.16s ease-out;
+  --transition-base: 0.28s ease;
+  --transition-slow: 0.42s ease;
+
+  --container-width: 75rem;
+  --container-gutter: 1.25rem;
+
+  --section-space: clamp(4rem, 8vw, 6rem);
+}

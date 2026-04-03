@@ -1,0 +1,117 @@
+.categories__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.categories__title {
+  margin-bottom: 0;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.categories__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.categories__item {
+  min-width: 0;
+}
+
+.categories__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 11rem;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 60%),
+    var(--color-surface);
+  overflow: hidden;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-fast);
+}
+
+.categories__card::after {
+  content: "";
+  position: absolute;
+  inset: auto -20% -35% auto;
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  background: var(--color-accent-soft);
+  filter: blur(1rem);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.categories__card:hover,
+.categories__card:focus-visible {
+  border-color: var(--color-accent);
+  background: var(--color-surface-elevated);
+  box-shadow:
+    0 0 0 1px rgba(0, 240, 138, 0.06),
+    var(--shadow-accent);
+  transform: translateY(-2px);
+}
+
+.categories__card:hover::after,
+.categories__card:focus-visible::after {
+  opacity: 1;
+}
+
+.categories__icon {
+  position: relative;
+  z-index: 1;
+  color: var(--color-accent);
+  font-size: var(--text-small);
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.categories__name {
+  position: relative;
+  z-index: 1;
+  max-width: 10ch;
+  color: var(--color-text);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 64rem) {
+  .categories__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .categories__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .categories__card {
+    min-height: 9rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .categories__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .categories__name {
+    max-width: none;
+  }
+}
