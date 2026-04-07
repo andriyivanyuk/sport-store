@@ -1,26 +1,660 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sport Store | Request</title>
+    <meta
+      name="description"
+      content="Сторінка запиту на товар у СпортМаркет: залиште контакти, оберіть доставку та надішліть звернення менеджеру."
+    />
+    <title>СпортМаркет | Запит на товар</title>
     <link rel="stylesheet" href="./styles/main.css" />
   </head>
   <body>
     <div class="page">
+      <header class="header">
+        <div class="header__container container">
+          <div class="header__top">
+            <button
+              class="header__action header__action--menu"
+              type="button"
+              aria-label="Відкрити меню навігації"
+            >
+              <span class="header__action-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 7H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 17H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <div class="header__brand">
+              <a
+                class="header__logo"
+                href="./index.html"
+                aria-label="СпортМаркет, перейти на головну"
+              >
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">СпортМаркет</span>
+              </a>
+            </div>
+
+            <div class="header__search">
+              <form class="header__search-form" action="#" role="search">
+                <label class="visually-hidden" for="request-search"
+                  >Пошук товарів</label
+                >
+                <input
+                  class="header__search-input"
+                  id="request-search"
+                  type="search"
+                  name="search"
+                  placeholder="Пошук екіпірування, взуття та аксесуарів"
+                />
+                <button
+                  class="header__search-button"
+                  type="submit"
+                  aria-label="Запустити пошук"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="6.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M16 16L20 20"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+
+            <div class="header__actions" aria-label="Дії в шапці сайту">
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Обране"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 20.5L4.8 13.6C2.9 11.7 2.9 8.6 4.8 6.7C6.6 4.9 9.5 4.8 11.4 6.4L12 6.9L12.6 6.4C14.5 4.8 17.4 4.9 19.2 6.7C21.1 8.6 21.1 11.7 19.2 13.6L12 20.5Z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <a
+                class="header__action"
+                href="./contacts.html"
+                aria-label="Профіль"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="12"
+                      cy="8"
+                      r="3.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M5 19C6.8 15.8 9.1 14.5 12 14.5C14.9 14.5 17.2 15.8 19 19"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Список запитів"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3.5 5H6L8.2 15H17.2L19.5 8H7.1"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="10" cy="18.5" r="1.2" fill="currentColor" />
+                    <circle cx="16.5" cy="18.5" r="1.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="header__action-badge">1</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="header__bottom">
+            <nav class="header__nav" aria-label="Основна навігація">
+              <ul class="header__nav-list">
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./product.html">Новинки</a>
+                </li>
+                <li class="header__nav-item">
+                  <a
+                    class="header__nav-link"
+                    href="./request.html"
+                    aria-current="page"
+                    >Запит на підбір</a
+                  >
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
       <main class="page__main">
-        <section
-          class="page__section section-spacing"
-          aria-labelledby="request-page-title"
-        >
-          <div class="container">
-            <h1 id="request-page-title" class="section-title">Request Page</h1>
-            <p class="section-subtitle">
-              Starter template for future inquiry and request flow.
-            </p>
+        <section class="page__section section-spacing--compact request-page">
+          <div class="request-page__container container">
+            <nav class="request-page__breadcrumbs" aria-label="Хлібні крихти">
+              <a class="request-page__breadcrumb-link" href="./index.html"
+                >Головна</a
+              >
+              <span
+                class="request-page__breadcrumb-separator"
+                aria-hidden="true"
+                >/</span
+              >
+              <a class="request-page__breadcrumb-link" href="./product.html"
+                >Кросівки Sprint Motion</a
+              >
+              <span
+                class="request-page__breadcrumb-separator"
+                aria-hidden="true"
+                >/</span
+              >
+              <span class="request-page__breadcrumb-current">Запит</span>
+            </nav>
+
+            <section
+              class="request-page__intro"
+              aria-labelledby="request-page-title"
+            >
+              <div class="request-page__intro-main">
+                <p class="section-subtitle accent-text">Запит на товар</p>
+                <h1 id="request-page-title" class="request-page__title">
+                  ОФОРМЛЕННЯ ЗАПИТУ НА ТОВАР
+                </h1>
+                <p class="request-page__lead">
+                  Ви надсилаєте звернення на вибрану модель, а не проходите
+                  класичний checkout. Менеджер підтвердить деталі, допоможе з
+                  підбором і погодить спосіб отримання після контакту з вами.
+                </p>
+              </div>
+
+              <div class="request-page__intro-note">
+                <p class="request-page__intro-note-title">Формат звернення</p>
+                <ul class="request-page__intro-list">
+                  <li>без онлайн-оплати на цьому етапі</li>
+                  <li>уточнення наявності та розміру після заявки</li>
+                  <li>доставка узгоджується під ваш сценарій отримання</li>
+                </ul>
+              </div>
+            </section>
+
+            <section
+              class="request-product"
+              aria-labelledby="request-product-title"
+            >
+              <div class="request-product__media">
+                <img
+                  class="request-product__image"
+                  src="./assets/images/product/sprint-motion-01.png"
+                  alt="Кросівки Sprint Motion"
+                  width="800"
+                  height="600"
+                />
+              </div>
+
+              <div class="request-product__content">
+                <p class="request-product__eyebrow accent-text">
+                  Бігове взуття
+                </p>
+                <h2 id="request-product-title" class="request-product__title">
+                  Кросівки Sprint Motion
+                </h2>
+                <div class="request-product__price">
+                  <span class="request-product__price-old">5 490 грн</span>
+                  <span class="request-product__price-current">4 790 грн</span>
+                </div>
+              </div>
+
+              <div class="request-product__note">
+                <p class="request-product__note-title">Що далі</p>
+                <p class="request-product__note-text">
+                  Менеджер зв'яжеться з вами для уточнення деталей,
+                  підтвердження наявності та способу отримання товару.
+                </p>
+              </div>
+            </section>
+
+            <form
+              class="request-form"
+              action="#"
+              method="post"
+              data-request-form
+            >
+              <input
+                type="hidden"
+                name="product"
+                value="Кросівки Sprint Motion"
+              />
+
+              <section
+                class="request-form__section"
+                aria-labelledby="request-customer-title"
+              >
+                <div class="request-form__section-header">
+                  <p class="section-subtitle accent-text">Контактні дані</p>
+                  <h2
+                    id="request-customer-title"
+                    class="request-form__section-title"
+                  >
+                    КОМУ ПЕРЕДЗВОНИТИ
+                  </h2>
+                </div>
+
+                <div class="request-form__grid request-form__grid--two">
+                  <div class="form-field">
+                    <label class="form-field__label" for="request-name"
+                      >Ім'я</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="request-name"
+                      name="name"
+                      type="text"
+                      autocomplete="name"
+                      placeholder="Ваше ім'я"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-field__label" for="request-phone"
+                      >Телефон</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="request-phone"
+                      name="phone"
+                      type="tel"
+                      autocomplete="tel"
+                      inputmode="tel"
+                      placeholder="+380 XX XXX XX XX"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field request-form__field--wide">
+                    <label class="form-field__label" for="request-email"
+                      >Email</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="request-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="name@example.com"
+                    />
+                    <p class="form-field__hint">
+                      Необов'язково, якщо зручніше отримати відповідь телефоном.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <fieldset
+                class="request-form__section request-delivery"
+                aria-describedby="request-delivery-description"
+              >
+                <div class="request-form__section-header">
+                  <p class="section-subtitle accent-text">Спосіб отримання</p>
+                  <legend
+                    id="request-delivery-title"
+                    class="request-form__section-title"
+                  >
+                    ЯК ОРГАНІЗУВАТИ ДОСТАВКУ
+                  </legend>
+                </div>
+
+                <p
+                  id="request-delivery-description"
+                  class="request-delivery__description"
+                >
+                  Оберіть сценарій отримання. Після цього форма покаже тільки ті
+                  поля, які реально потрібні для вашого запиту.
+                </p>
+
+                <div class="request-delivery__options">
+                  <label class="request-delivery__choice">
+                    <input
+                      class="request-delivery__choice-input radio__input"
+                      type="radio"
+                      name="delivery-method"
+                      value="nova-poshta"
+                      checked
+                    />
+                    <span class="request-delivery__choice-card">
+                      <span class="radio__dot" aria-hidden="true"></span>
+                      <span class="request-delivery__choice-content">
+                        <span class="request-delivery__choice-title"
+                          >Нова Пошта</span
+                        >
+                        <span class="request-delivery__choice-text"
+                          >Окремі поля для міста та відділення, підготовлені під
+                          майбутню API-інтеграцію.</span
+                        >
+                      </span>
+                    </span>
+                  </label>
+
+                  <label class="request-delivery__choice">
+                    <input
+                      class="request-delivery__choice-input radio__input"
+                      type="radio"
+                      name="delivery-method"
+                      value="other"
+                    />
+                    <span class="request-delivery__choice-card">
+                      <span class="radio__dot" aria-hidden="true"></span>
+                      <span class="request-delivery__choice-content">
+                        <span class="request-delivery__choice-title"
+                          >Інша служба доставки</span
+                        >
+                        <span class="request-delivery__choice-text"
+                          >Для Meest та інших сервісів з ручним введенням назви
+                          служби й адреси отримання.</span
+                        >
+                      </span>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="request-delivery__panels">
+                  <section
+                    class="request-delivery__panel"
+                    data-delivery-panel="nova-poshta"
+                  >
+                    <div class="request-form__grid request-form__grid--two">
+                      <div class="form-field">
+                        <label class="form-field__label" for="request-np-city"
+                          >Місто</label
+                        >
+                        <input
+                          class="form-field__control input"
+                          id="request-np-city"
+                          name="nova-poshta-city"
+                          type="text"
+                          placeholder="Наприклад, Київ"
+                          data-delivery-field
+                          data-delivery-required="true"
+                          data-np-city
+                        />
+                        <p class="form-field__hint">
+                          Окреме поле під майбутній пошук міста через API.
+                        </p>
+                      </div>
+
+                      <div
+                        class="form-field request-delivery__field request-delivery__field--dependent"
+                      >
+                        <label class="form-field__label" for="request-np-branch"
+                          >Відділення</label
+                        >
+                        <input
+                          class="form-field__control input"
+                          id="request-np-branch"
+                          name="nova-poshta-branch"
+                          type="text"
+                          placeholder="Спершу вкажіть місто"
+                          data-delivery-field
+                          data-delivery-required="true"
+                          data-requires-city="true"
+                          data-np-branch
+                          disabled
+                        />
+                        <p class="form-field__hint" data-np-branch-hint>
+                          Поле відділення активується після введення міста, щоб
+                          підкреслити залежність для майбутньої інтеграції.
+                        </p>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section
+                    class="request-delivery__panel"
+                    data-delivery-panel="other"
+                    hidden
+                  >
+                    <div class="request-form__grid request-form__grid--two">
+                      <div class="form-field request-form__field--wide">
+                        <label
+                          class="form-field__label"
+                          for="request-delivery-service"
+                          >Назва служби доставки</label
+                        >
+                        <input
+                          class="form-field__control input"
+                          id="request-delivery-service"
+                          name="custom-delivery-service"
+                          type="text"
+                          placeholder="Наприклад, Meest, Delivery або інший сервіс"
+                          data-delivery-field
+                          data-delivery-required="true"
+                        />
+                      </div>
+
+                      <div class="form-field">
+                        <label
+                          class="form-field__label"
+                          for="request-other-city"
+                          >Місто</label
+                        >
+                        <input
+                          class="form-field__control input"
+                          id="request-other-city"
+                          name="custom-delivery-city"
+                          type="text"
+                          placeholder="Ваше місто"
+                          data-delivery-field
+                          data-delivery-required="true"
+                        />
+                      </div>
+
+                      <div class="form-field">
+                        <label
+                          class="form-field__label"
+                          for="request-other-branch"
+                          >Відділення / адреса отримання</label
+                        >
+                        <input
+                          class="form-field__control input"
+                          id="request-other-branch"
+                          name="custom-delivery-branch"
+                          type="text"
+                          placeholder="Відділення, поштомат або повна адреса"
+                          data-delivery-field
+                          data-delivery-required="true"
+                        />
+                      </div>
+                    </div>
+                  </section>
+                </div>
+
+                <p
+                  class="request-delivery__status visually-hidden"
+                  data-request-delivery-status
+                  aria-live="polite"
+                ></p>
+              </fieldset>
+
+              <section
+                class="request-form__section"
+                aria-labelledby="request-comment-title"
+              >
+                <div class="request-form__section-header">
+                  <p class="section-subtitle accent-text">Побажання</p>
+                  <h2
+                    id="request-comment-title"
+                    class="request-form__section-title"
+                  >
+                    КОМЕНТАР ДО ЗАПИТУ
+                  </h2>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-field__label" for="request-comment"
+                    >Коментар</label
+                  >
+                  <textarea
+                    class="form-field__control textarea"
+                    id="request-comment"
+                    name="comment"
+                    rows="5"
+                    placeholder="Наприклад, потрібен розмір 42, консультація по посадці або доставка на конкретний день."
+                  ></textarea>
+                </div>
+              </section>
+
+              <div class="request-form__footer">
+                <div class="request-form__actions">
+                  <button class="button button--primary" type="submit">
+                    НАДІСЛАТИ ЗАПИТ
+                  </button>
+                  <a class="button button--secondary" href="./product.html">
+                    ПОВЕРНУТИСЯ ДО ТОВАРУ
+                  </a>
+                </div>
+                <p class="request-form__footer-text">
+                  Після отримання форми ми зв'яжемося з вами для уточнення
+                  наявності, параметрів товару та фінального способу отримання.
+                </p>
+              </div>
+            </form>
           </div>
         </section>
       </main>
+
+      <footer class="footer">
+        <div class="footer__container container">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <a class="footer__logo" href="./index.html">СпортМаркет</a>
+              <p class="footer__text">
+                Магазин спортивного одягу, взуття та екіпірування у форматі
+                запиту. Допомагаємо швидко знайти потрібний товар і підібрати
+                рішення під ваші задачі.
+              </p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навігація в підвалі сайту">
+              <p class="footer__nav-title">Навігація</p>
+              <ul class="footer__nav-list">
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./product.html">Новинки</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./request.html"
+                    >Залишити запит</a
+                  >
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+
+            <div class="footer__contacts">
+              <p class="footer__contacts-title">Контакти</p>
+              <ul class="footer__contacts-list">
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="tel:+380671112233"
+                    >+380 67 111 22 33</a
+                  >
+                </li>
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="mailto:hello@sportmarket.ua"
+                    >hello@sportmarket.ua</a
+                  >
+                </li>
+                <li class="footer__contacts-item">Київ, Україна</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p class="footer__copy">
+              © 2026 СпортМаркет. Спортивні товари та підбір на запит.
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
 
     <script src="./js/main.js"></script>
