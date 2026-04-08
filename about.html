@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Про СпортМаркет: як ми допомагаємо підібрати спортивні товари та оформити замовлення без зайвих кроків."
+    />
+    <title>СпортМаркет | Про нас</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header__container container">
+          <div class="header__top">
+            <button
+              class="header__action header__action--menu"
+              type="button"
+              aria-label="Відкрити меню навігації"
+            >
+              <span class="header__action-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 7H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 17H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <div class="header__brand">
+              <a
+                class="header__logo"
+                href="./index.html"
+                aria-label="СпортМаркет, перейти на головну"
+              >
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">СпортМаркет</span>
+              </a>
+            </div>
+
+            <div class="header__search">
+              <form class="header__search-form" action="#" role="search">
+                <label class="visually-hidden" for="about-search"
+                  >Пошук товарів</label
+                >
+                <input
+                  class="header__search-input"
+                  id="about-search"
+                  type="search"
+                  name="search"
+                  placeholder="Пошук екіпірування, взуття та аксесуарів"
+                />
+                <button
+                  class="header__search-button"
+                  type="submit"
+                  aria-label="Запустити пошук"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="6.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M16 16L20 20"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+
+            <div class="header__actions" aria-label="Дії в шапці сайту">
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Список замовлень"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3.5 5H6L8.2 15H17.2L19.5 8H7.1"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="10" cy="18.5" r="1.2" fill="currentColor" />
+                    <circle cx="16.5" cy="18.5" r="1.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="header__action-badge">1</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="header__bottom">
+            <nav class="header__nav" aria-label="Основна навігація">
+              <ul class="header__nav-list">
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./request.html"
+                    >Підбір товару</a
+                  >
+                </li>
+                <li class="header__nav-item">
+                  <a
+                    class="header__nav-link"
+                    href="./about.html"
+                    aria-current="page"
+                    >Про нас</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main class="page__main">
+        <section class="page__section section-spacing--compact about-page">
+          <div class="about-page__container container">
+            <nav class="about-page__breadcrumbs" aria-label="Хлібні крихти">
+              <a class="about-page__breadcrumb-link" href="./index.html"
+                >Головна</a
+              >
+              <span class="about-page__breadcrumb-separator" aria-hidden="true"
+                >/</span
+              >
+              <span class="about-page__breadcrumb-current">Про нас</span>
+            </nav>
+
+            <section
+              class="about-page__hero"
+              aria-labelledby="about-page-title"
+            >
+              <div class="about-page__hero-main">
+                <p class="section-subtitle accent-text">Про СпортМаркет</p>
+                <h1 id="about-page-title" class="about-page__title">
+                  СПОРТИВНІ ТОВАРИ З ДОПОМОГОЮ У ВИБОРІ
+                </h1>
+                <p class="about-page__lead">
+                  СпортМаркет поєднує зручність сучасного каталогу з реальною
+                  допомогою у виборі. Ми працюємо так, щоб підібрати товар
+                  точніше, уточнити деталі та погодити замовлення без поспіху.
+                </p>
+              </div>
+
+              <div class="about-page__hero-note">
+                <p class="about-page__note-title">Наш підхід</p>
+                <p class="about-page__note-text">
+                  Менше випадкових рішень. Більше ясності в процесі, комунікації
+                  та підборі.
+                </p>
+              </div>
+            </section>
+
+            <section
+              class="about-section"
+              aria-labelledby="about-what-we-do-title"
+            >
+              <div class="about-section__header">
+                <p class="section-subtitle accent-text">Що ми робимо</p>
+                <h2 id="about-what-we-do-title" class="about-section__title">
+                  НЕ КЛАСИЧНИЙ CHECKOUT, А КЕРОВАНИЙ ВИБІР
+                </h2>
+              </div>
+
+              <div class="about-section__content about-section__content--split">
+                <p>
+                  СпортМаркет створений для тих, кому важливо не просто
+                  натиснути кнопку купівлі, а обрати товар правильно. Ми
+                  допомагаємо перед замовленням уточнити наявність, параметри,
+                  розмір і формат доставки ще до підтвердження замовлення.
+                </p>
+                <p>
+                  Такий формат особливо зручний для спортивного взуття,
+                  екіпірування та товарів, де мають значення посадка, сценарій
+                  використання і реальна відповідність вашим задачам.
+                </p>
+              </div>
+            </section>
+
+            <section class="about-section" aria-labelledby="about-flow-title">
+              <div class="about-section__header">
+                <p class="section-subtitle accent-text">Як це працює</p>
+                <h2 id="about-flow-title" class="about-section__title">
+                  ПРОСТИЙ ПРОЦЕС У 4 КРОКИ
+                </h2>
+              </div>
+
+              <div class="about-flow">
+                <article class="about-flow__item">
+                  <span class="about-flow__step">01</span>
+                  <h3 class="about-flow__title">Оберіть товар</h3>
+                  <p class="about-flow__text">
+                    Перегляньте каталог і відкрийте позицію, яка вас цікавить.
+                  </p>
+                </article>
+
+                <article class="about-flow__item">
+                  <span class="about-flow__step">02</span>
+                  <h3 class="about-flow__title">Оформіть замовлення</h3>
+                  <p class="about-flow__text">
+                    Вкажіть контакти, побажання та зручний спосіб отримання.
+                  </p>
+                </article>
+
+                <article class="about-flow__item">
+                  <span class="about-flow__step">03</span>
+                  <h3 class="about-flow__title">Отримайте уточнення</h3>
+                  <p class="about-flow__text">
+                    Менеджер зв'яжеться з вами, щоб підтвердити деталі та
+                    допомогти з вибором.
+                  </p>
+                </article>
+
+                <article class="about-flow__item">
+                  <span class="about-flow__step">04</span>
+                  <h3 class="about-flow__title">Погодьте замовлення</h3>
+                  <p class="about-flow__text">
+                    Після уточнення параметрів і доставки ми погоджуємо фінальне
+                    оформлення.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <section
+              class="about-section"
+              aria-labelledby="about-advantages-title"
+            >
+              <div class="about-section__header">
+                <p class="section-subtitle accent-text">Чому обирають нас</p>
+                <h2 id="about-advantages-title" class="about-section__title">
+                  СПОКІЙНИЙ СЕРВІС БЕЗ ЗАЙВОГО ШУМУ
+                </h2>
+              </div>
+
+              <div class="about-advantages">
+                <article class="about-advantages__item">
+                  <h3 class="about-advantages__title">Персональний підхід</h3>
+                  <p class="about-advantages__text">
+                    Ми враховуємо не лише товар, а й ваш сценарій використання.
+                  </p>
+                </article>
+                <article class="about-advantages__item">
+                  <h3 class="about-advantages__title">Допомога з підбором</h3>
+                  <p class="about-advantages__text">
+                    Розмір, посадка, тип активності та навантаження мають
+                    значення.
+                  </p>
+                </article>
+                <article class="about-advantages__item">
+                  <h3 class="about-advantages__title">Гнучка доставка</h3>
+                  <p class="about-advantages__text">
+                    Ми погоджуємо спосіб отримання під ваше замовлення, а не
+                    змушуємо підлаштовуватись під жорсткий checkout.
+                  </p>
+                </article>
+                <article class="about-advantages__item">
+                  <h3 class="about-advantages__title">Жива комунікація</h3>
+                  <p class="about-advantages__text">
+                    Ви отримуєте не формальний процес, а реальне уточнення
+                    деталей перед підтвердженням.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <section class="about-trust" aria-labelledby="about-trust-title">
+              <div class="about-section__header">
+                <p class="section-subtitle accent-text">Довіра до процесу</p>
+                <h2 id="about-trust-title" class="about-section__title">
+                  НАМ ВАЖЛИВА ТОЧНІСТЬ У ДЕТАЛЯХ
+                </h2>
+              </div>
+
+              <div class="about-trust__content">
+                <p>
+                  Ми швидко відповідаємо, уточнюємо важливі параметри та
+                  допомагаємо уникнути помилок у виборі. Якщо ви не впевнені в
+                  моделі, розмірі або способі доставки, ми допоможемо
+                  розібратись до фінального погодження.
+                </p>
+                <p class="about-trust__note">
+                  Спокійний процес. Зрозумілі кроки. Реальний супровід.
+                </p>
+              </div>
+            </section>
+
+            <section
+              class="about-section"
+              aria-labelledby="about-audience-title"
+            >
+              <div class="about-section__header">
+                <p class="section-subtitle accent-text">Кому це підійде</p>
+                <h2 id="about-audience-title" class="about-section__title">
+                  ДЛЯ ТИХ, ХТО ХОЧЕ ОБРАТИ ТОЧНІШЕ
+                </h2>
+              </div>
+
+              <div class="about-audience">
+                <article class="about-audience__item">
+                  <h3 class="about-audience__title">Початківцям</h3>
+                  <p class="about-audience__text">
+                    Якщо ви ще не впевнені, що саме вам потрібно, ми допоможемо
+                    звузити вибір.
+                  </p>
+                </article>
+                <article class="about-audience__item">
+                  <h3 class="about-audience__title">
+                    Тим, хто тренується регулярно
+                  </h3>
+                  <p class="about-audience__text">
+                    Коли важливі характеристики товару, посадка та відповідність
+                    вашому навантаженню.
+                  </p>
+                </article>
+                <article class="about-audience__item">
+                  <h3 class="about-audience__title">
+                    Тим, хто цінує підтримку
+                  </h3>
+                  <p class="about-audience__text">
+                    Коли важлива не лише наявність товару, а й зрозуміла жива
+                    комунікація.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <section class="about-cta" aria-labelledby="about-cta-title">
+              <div class="about-cta__content">
+                <p class="section-subtitle accent-text">Наступний крок</p>
+                <h2 id="about-cta-title" class="about-section__title">
+                  ГОТОВІ ОБРАТИ ПОТРІБНЕ
+                </h2>
+                <p class="about-cta__text">
+                  Перейдіть до каталогу, якщо хочете переглянути доступні
+                  товари. Якщо вже знайшли потрібну позицію, оформіть замовлення
+                  і ми допоможемо узгодити деталі.
+                </p>
+              </div>
+
+              <div class="about-cta__actions">
+                <a class="button button--secondary" href="./catalog.html"
+                  >ПЕРЕЙТИ В КАТАЛОГ</a
+                >
+                <a class="button button--primary" href="./request.html"
+                  >ЗАМОВИТИ</a
+                >
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__container container">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <a class="footer__logo" href="./index.html">СпортМаркет</a>
+              <p class="footer__text">
+                Магазин спортивного одягу, взуття та екіпірування з допомогою у
+                виборі. Допомагаємо швидко знайти потрібний товар і підібрати
+                рішення під ваші задачі.
+              </p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навігація в підвалі сайту">
+              <p class="footer__nav-title">Навігація</p>
+              <ul class="footer__nav-list">
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./request.html"
+                    >Замовлення товару</a
+                  >
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./about.html">Про нас</a>
+                </li>
+              </ul>
+            </nav>
+
+            <div class="footer__contacts">
+              <p class="footer__contacts-title">Контакти</p>
+              <ul class="footer__contacts-list">
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="tel:+380671112233"
+                    >+380 67 111 22 33</a
+                  >
+                </li>
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="mailto:hello@sportmarket.ua"
+                    >hello@sportmarket.ua</a
+                  >
+                </li>
+                <li class="footer__contacts-item">Київ, Україна</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p class="footer__copy">
+              © 2026 СпортМаркет. Спортивні товари та допомога з вибором.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

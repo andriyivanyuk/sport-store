@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Каталог спортивного спорядження у форматі запиту від СпортМаркет."
+      content="Каталог спортивного спорядження від СпортМаркет з простим оформленням замовлення."
     />
     <title>СпортМаркет | Каталог</title>
     <link rel="stylesheet" href="./styles/main.css" />
@@ -103,54 +103,7 @@
               <a
                 class="header__action"
                 href="./request.html"
-                aria-label="Обране"
-              >
-                <span class="header__action-icon" aria-hidden="true">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M12 20.5L4.8 13.6C2.9 11.7 2.9 8.6 4.8 6.7C6.6 4.9 9.5 4.8 11.4 6.4L12 6.9L12.6 6.4C14.5 4.8 17.4 4.9 19.2 6.7C21.1 8.6 21.1 11.7 19.2 13.6L12 20.5Z"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </span>
-              </a>
-              <a
-                class="header__action"
-                href="./contacts.html"
-                aria-label="Профіль"
-              >
-                <span class="header__action-icon" aria-hidden="true">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <circle
-                      cx="12"
-                      cy="8"
-                      r="3.5"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                    />
-                    <path
-                      d="M5 19C6.8 15.8 9.1 14.5 12 14.5C14.9 14.5 17.2 15.8 19 19"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </span>
-              </a>
-              <a
-                class="header__action"
-                href="./request.html"
-                aria-label="Список запитів"
+                aria-label="Список замовлень"
               >
                 <span class="header__action-icon" aria-hidden="true">
                   <svg
@@ -186,17 +139,12 @@
                   >
                 </li>
                 <li class="header__nav-item">
-                  <a class="header__nav-link" href="./product.html">Новинки</a>
-                </li>
-                <li class="header__nav-item">
                   <a class="header__nav-link" href="./request.html"
-                    >Запит на підбір</a
+                    >Підбір товару</a
                   >
                 </li>
                 <li class="header__nav-item">
-                  <a class="header__nav-link" href="./contacts.html"
-                    >Контакти</a
-                  >
+                  <a class="header__nav-link" href="./about.html">Про нас</a>
                 </li>
               </ul>
             </nav>
@@ -207,7 +155,7 @@
       <main class="page__main">
         <section
           class="page__section section-spacing--compact"
-          aria-labelledby="catalog-page-title"
+          aria-label="Каталог товарів"
         >
           <div class="catalog-page__container container">
             <div class="catalog-page__layout">
@@ -326,20 +274,6 @@
               </aside>
 
               <div class="catalog-page__content">
-                <div class="catalog-page__intro">
-                  <p class="section-subtitle accent-text">
-                    Каталог спорядження
-                  </p>
-                  <h1 id="catalog-page-title" class="section-title">
-                    Каталог товарів
-                  </h1>
-                  <p>
-                    Добірка спортивного одягу, екіпірування та аксесуарів у
-                    форматі запиту. Обирайте категорію, налаштовуйте фільтри та
-                    залишайте звернення на потрібний товар.
-                  </p>
-                </div>
-
                 <div class="catalog-toolbar">
                   <div class="catalog-toolbar__view">
                     <div
@@ -372,11 +306,12 @@
 
                   <div class="catalog-toolbar__sort">
                     <div class="sort-control">
-                      <label class="sort-control__label" for="catalog-sort"
-                        >Сортувати</label
+                      <select
+                        class="sort-control__select"
+                        id="catalog-sort"
+                        aria-label="Сортування товарів"
                       >
-                      <select class="sort-control__select" id="catalog-sort">
-                        <option>Популярні</option>
+                        <option>Сортувати</option>
                         <option>За зростанням ціни</option>
                         <option>За спаданням ціни</option>
                         <option>Новинки</option>
@@ -401,14 +336,9 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Кросівки для бігу</p>
                       <h3 class="product-card__title">
                         Кросівки Sprint Motion
                       </h3>
-                      <p class="product-card__text">
-                        Легка модель для щоденних пробіжок і темпових тренувань
-                        на різних дистанціях.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-old">5 490 грн</span>
                         <span class="product-card__price-current"
@@ -419,7 +349,7 @@
                         <a
                           class="button button--primary button--full"
                           href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a
                           class="button button--ghost button--full"
@@ -444,12 +374,7 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Рукавички для тренувань</p>
                       <h3 class="product-card__title">Рукавички Power Grip</h3>
-                      <p class="product-card__text">
-                        Надійна фіксація та захист долоні для силових вправ,
-                        кросфіту й функціонального тренінгу.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-current"
                           >1 190 грн</span
@@ -459,7 +384,7 @@
                         <a
                           class="button button--primary button--full"
                           href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a
                           class="button button--ghost button--full"
@@ -481,14 +406,9 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Туристичний рюкзак</p>
                       <h3 class="product-card__title">
                         Рюкзак Trail Vector 32L
                       </h3>
-                      <p class="product-card__text">
-                        Місткий рюкзак для походів і активного трекінгу з
-                        продуманою організацією спорядження.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-old">4 850 грн</span>
                         <span class="product-card__price-current"
@@ -499,7 +419,7 @@
                         <a
                           class="button button--primary button--full"
                           href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a
                           class="button button--ghost button--full"
@@ -517,12 +437,7 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Велошолом</p>
                       <h3 class="product-card__title">Велошолом Aero Line</h3>
-                      <p class="product-card__text">
-                        Аеродинамічна модель з вентиляцією та зручною посадкою
-                        для міських поїздок і тренувань.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-current"
                           >2 990 грн</span
@@ -532,7 +447,7 @@
                         <a
                           class="button button--primary button--full"
                           href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a
                           class="button button--ghost button--full"
@@ -554,14 +469,9 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Пляшка для води</p>
                       <h3 class="product-card__title">
                         Пляшка Hydro Sport 750
                       </h3>
-                      <p class="product-card__text">
-                        Легка пляшка для тренувань у залі, пробіжок та щоденного
-                        відновлення водного балансу.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-old">790 грн</span>
                         <span class="product-card__price-current">590 грн</span>
@@ -570,7 +480,7 @@
                         <a
                           class="button button--primary button--full"
                           href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a
                           class="button button--ghost button--full"
@@ -592,14 +502,9 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Фітнес-резинки</p>
                       <h3 class="product-card__title">
                         Набір Resistance Bands Pro
                       </h3>
-                      <p class="product-card__text">
-                        Комплект резинок для розминки, функціональних тренувань
-                        та домашнього силового блоку.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-current">990 грн</span>
                       </div>
@@ -607,7 +512,7 @@
                         <a
                           class="button button--primary button--full"
                           href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a
                           class="button button--ghost button--full"
@@ -635,15 +540,9 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Туристичний рюкзак</p>
                       <h3 class="product-card__title">
                         Рюкзак Trail Vector 32L
                       </h3>
-                      <p class="product-card__text">
-                        Функціональний рюкзак для одноденних походів, активного
-                        трекінгу та виїздів на природу з продуманою організацією
-                        відділень.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-old">4 850 грн</span>
                         <span class="product-card__price-current"
@@ -652,7 +551,7 @@
                       </div>
                       <div class="product-card__actions">
                         <a class="button button--primary" href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a class="button button--ghost" href="./product.html"
                           >ДЕТАЛЬНІШЕ</a
@@ -675,14 +574,9 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Кросівки для бігу</p>
                       <h3 class="product-card__title">
                         Кросівки Sprint Motion
                       </h3>
-                      <p class="product-card__text">
-                        Легка модель для щоденних пробіжок, інтервальних сесій і
-                        тренувань із фокусом на швидкість та комфорт.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-old">5 490 грн</span>
                         <span class="product-card__price-current"
@@ -691,7 +585,7 @@
                       </div>
                       <div class="product-card__actions">
                         <a class="button button--primary" href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a class="button button--ghost" href="./product.html"
                           >ДЕТАЛЬНІШЕ</a
@@ -707,13 +601,7 @@
                       </div>
                     </div>
                     <div class="product-card__content">
-                      <p class="product-card__meta">Велошолом</p>
                       <h3 class="product-card__title">Велошолом Aero Line</h3>
-                      <p class="product-card__text">
-                        Аеродинамічна модель з вентиляцією, легкою вагою та
-                        зручною посадкою для міських поїздок, шосе і
-                        тренувальних заїздів.
-                      </p>
                       <div class="product-card__price">
                         <span class="product-card__price-current"
                           >2 990 грн</span
@@ -721,7 +609,7 @@
                       </div>
                       <div class="product-card__actions">
                         <a class="button button--primary" href="./request.html"
-                          >ЗАЛИШИТИ ЗАПИТ</a
+                          >ЗАМОВИТИ</a
                         >
                         <a class="button button--ghost" href="./product.html"
                           >ДЕТАЛЬНІШЕ</a
@@ -802,8 +690,8 @@
             <div class="footer__brand">
               <a class="footer__logo" href="./index.html">СпортМаркет</a>
               <p class="footer__text">
-                Магазин спортивного одягу, взуття та екіпірування у форматі
-                запиту. Допомагаємо швидко знайти потрібний товар і підібрати
+                Магазин спортивного одягу, взуття та екіпірування з допомогою у
+                виборі. Допомагаємо швидко знайти потрібний товар і підібрати
                 рішення під ваші задачі.
               </p>
             </div>
@@ -815,17 +703,12 @@
                   <a class="footer__nav-link" href="./catalog.html">Каталог</a>
                 </li>
                 <li class="footer__nav-item">
-                  <a class="footer__nav-link" href="./product.html">Новинки</a>
-                </li>
-                <li class="footer__nav-item">
                   <a class="footer__nav-link" href="./request.html"
-                    >Залишити запит</a
+                    >Замовлення товару</a
                   >
                 </li>
                 <li class="footer__nav-item">
-                  <a class="footer__nav-link" href="./contacts.html"
-                    >Контакти</a
-                  >
+                  <a class="footer__nav-link" href="./about.html">Про нас</a>
                 </li>
               </ul>
             </nav>
@@ -850,7 +733,7 @@
 
           <div class="footer__bottom">
             <p class="footer__copy">
-              © 2026 СпортМаркет. Спортивні товари та підбір на запит.
+              © 2026 СпортМаркет. Спортивні товари та допомога з вибором.
             </p>
           </div>
         </div>

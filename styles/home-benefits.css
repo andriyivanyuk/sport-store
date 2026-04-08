@@ -1,0 +1,102 @@
+.home-benefits {
+  position: relative;
+}
+
+.home-benefits__container {
+  padding: clamp(1.4rem, 2.8vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 40%),
+    var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.home-benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.home-benefits__item {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-sm);
+  padding: clamp(1rem, 2vw, 1.4rem);
+  text-align: center;
+}
+
+.home-benefits__item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  right: calc(var(--space-lg) * -0.5);
+  width: 1px;
+  height: 80%;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+}
+
+.home-benefits__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at top, rgba(212, 175, 55, 0.1), transparent 62%),
+    rgba(255, 255, 255, 0.02);
+  color: var(--color-premium);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.home-benefits__icon svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.home-benefits__title {
+  margin-bottom: 0;
+  max-width: 18ch;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  line-height: 1.08;
+}
+
+.home-benefits__text {
+  margin-bottom: 0;
+  max-width: 30ch;
+  font-size: var(--text-small);
+}
+
+@media (max-width: 64rem) {
+  .home-benefits__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-benefits__item:not(:last-child)::after {
+    top: auto;
+    right: auto;
+    bottom: calc(var(--space-lg) * -0.5);
+    left: 10%;
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.08),
+      transparent
+    );
+  }
+
+  .home-benefits__title,
+  .home-benefits__text {
+    max-width: none;
+  }
+}

@@ -21,8 +21,8 @@
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-sm);
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent),
-    var(--color-surface);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent),
+    var(--color-surface-elevated);
   color: var(--color-text);
   font-size: var(--text-base);
   line-height: 1.4;
@@ -43,7 +43,7 @@
 .input:hover,
 .textarea:hover,
 .select:hover {
-  border-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.16);
 }
 
 .form-field__control:focus,
@@ -51,11 +51,11 @@
 .textarea:focus,
 .select:focus {
   outline: none;
-  border-color: var(--color-accent);
+  border-color: var(--color-accent-strong);
   box-shadow:
-    0 0 0 0.2rem var(--color-accent-soft),
-    0 0 1.2rem var(--color-accent-glow);
-  background: var(--color-surface-elevated);
+    0 0 0 0.18rem var(--color-accent-soft),
+    0 0 0 0.34rem rgba(212, 175, 55, 0.08);
+  background: var(--color-surface-strong);
 }
 
 .textarea {
@@ -171,20 +171,20 @@
 
 .checkbox:hover .checkbox__box,
 .radio:hover .radio__dot {
-  border-color: var(--color-accent);
+  border-color: var(--color-premium);
 }
 
 .checkbox__input:focus-visible + .checkbox__box,
 .radio__input:focus-visible + .radio__dot {
-  border-color: var(--color-accent);
-  box-shadow: 0 0 0 0.2rem var(--color-accent-soft);
+  border-color: var(--color-premium);
+  box-shadow: 0 0 0 0.18rem var(--color-premium-soft);
 }
 
 .checkbox__input:checked + .checkbox__box,
 .radio__input:checked + .radio__dot {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
-  box-shadow: 0 0 0.9rem var(--color-accent-glow);
+  border-color: var(--color-premium);
+  background: var(--color-premium);
+  box-shadow: 0 0 0 0.18rem rgba(212, 175, 55, 0.12);
 }
 
 .checkbox__input:checked + .checkbox__box::after {

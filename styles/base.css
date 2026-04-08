@@ -8,7 +8,12 @@ body {
   font-size: var(--text-body);
   line-height: var(--line-height-base);
   background:
-    radial-gradient(circle at top, var(--color-accent-soft), transparent 24%),
+    radial-gradient(circle at top, rgba(37, 99, 235, 0.08), transparent 28%),
+    radial-gradient(
+      circle at 100% 0,
+      rgba(212, 175, 55, 0.035),
+      transparent 16%
+    ),
     linear-gradient(180deg, var(--color-bg-alt) 0%, var(--color-bg) 100%);
   color: var(--color-text);
   text-rendering: optimizeLegibility;
@@ -30,7 +35,7 @@ h6 {
   color: var(--color-text);
   font-weight: 800;
   line-height: var(--line-height-tight);
-  letter-spacing: 0.05em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 
@@ -47,6 +52,7 @@ p {
   margin-bottom: var(--space-md);
   max-width: 65ch;
   color: var(--color-text-muted);
+  line-height: 1.68;
 }
 
 a {
@@ -57,10 +63,10 @@ a {
 
 a:hover,
 a:focus-visible {
-  color: var(--color-accent-strong);
+  color: var(--color-premium);
 }
 
 ::selection {
-  background: var(--color-accent-glow);
+  background: var(--color-accent-soft);
   color: var(--color-text);
 }

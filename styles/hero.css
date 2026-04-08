@@ -14,7 +14,12 @@
       var(--color-accent-soft) 0,
       transparent 22%
     ),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.02), transparent 44%);
+    radial-gradient(
+      circle at 18% 12%,
+      rgba(212, 175, 55, 0.05),
+      transparent 18%
+    ),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.03), transparent 46%);
   pointer-events: none;
 }
 
@@ -32,7 +37,7 @@
 
 .hero__eyebrow {
   margin-bottom: var(--space-sm);
-  color: var(--color-accent);
+  color: var(--color-premium);
   font-size: var(--text-small);
   font-weight: 800;
   letter-spacing: 0.18em;
@@ -74,7 +79,7 @@
   padding-inline: var(--space-sm);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(255, 255, 255, 0.025);
   color: var(--color-text);
   font-size: var(--text-xs);
   font-weight: 700;
@@ -87,8 +92,7 @@
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: var(--color-accent);
-  box-shadow: 0 0 0.75rem var(--color-accent-glow);
+  background: var(--color-premium);
 }
 
 .hero__visual {
@@ -120,7 +124,7 @@
       180deg,
       var(--color-surface-strong) 0%,
       var(--color-surface) 52%,
-      #0a0f14 100%
+      #0b1220 100%
     );
   box-shadow: var(--shadow-lg);
   overflow: hidden;
@@ -147,13 +151,12 @@
     linear-gradient(
       135deg,
       transparent 0 36%,
-      rgba(0, 240, 138, 0.9) 36% 44%,
+      rgba(37, 99, 235, 0.65) 36% 44%,
       transparent 44% 58%,
-      rgba(255, 255, 255, 0.08) 58% 62%,
+      rgba(212, 175, 55, 0.18) 58% 62%,
       transparent 62%
     ),
     linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.4));
-  filter: drop-shadow(0 0 2rem var(--color-accent-glow));
   transform: skewX(-12deg);
 }
 
@@ -164,10 +167,10 @@
   z-index: 1;
   max-width: 15rem;
   padding: 0.625rem 0.875rem;
-  border: 1px solid var(--color-border-strong);
+  border: 1px solid rgba(212, 175, 55, 0.18);
   border-radius: var(--radius-sm);
   background: var(--color-overlay);
-  color: var(--color-text);
+  color: var(--color-premium);
   font-size: var(--text-xs);
   font-weight: 800;
   letter-spacing: 0.12em;

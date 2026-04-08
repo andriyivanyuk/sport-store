@@ -15,16 +15,17 @@
 }
 
 .accent-text {
-  color: var(--color-accent);
+  color: var(--color-premium);
 }
 
 .section-title {
   font-size: clamp(var(--text-xl), 4vw, var(--text-3xl));
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
 }
 
 .section-subtitle {
+  color: var(--color-premium);
   font-size: var(--text-sm);
   font-weight: 700;
   letter-spacing: 0.16em;
