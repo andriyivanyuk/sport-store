@@ -376,7 +376,275 @@ function setupRequestForm() {
   render();
 }
 
+function setupOrderSummary() {
+  const summary = document.querySelector("[data-order-summary]");
+
+  if (!summary) {
+    return;
+  }
+
+  const head = summary.querySelector(".request-product__head");
+  const emptyState = summary.querySelector("[data-order-empty]");
+  const countValue = summary.querySelector("[data-order-count]");
+  const totalValue = summary.querySelector("[data-order-total]");
+  const clearButton = summary.querySelector("[data-order-clear]");
+  const refreshButton = summary.querySelector("[data-order-refresh]");
+  const summaryPanel = summary.querySelector("[data-order-summary-panel]");
+  const form = document.querySelector("[data-request-form]");
+  const quantityField = form?.querySelector("[data-order-quantity-field]");
+  const totalField = form?.querySelector("[data-order-total-field]");
+  const productField = form?.querySelector("[data-order-product-field]");
+  const submitButton = form?.querySelector("[data-order-submit]");
+  const footerText = form?.querySelector(".request-form__footer-text");
+  const defaultFooterText =
+    "Менеджер підтвердить деталі замовлення після отримання заявки.";
+  const emptyFooterText =
+    "Додайте товар у замовлення, щоб продовжити оформлення.";
+
+  const items = Array.from(summary.querySelectorAll("[data-order-item]")).map(
+    (item) => ({
+      element: item,
+      name: item.dataset.orderName || "Товар",
+      unitPrice: Number(item.dataset.orderUnitPrice || 0),
+      quantityValue: item.querySelector("[data-order-quantity-value]"),
+      rowTotalValue: item.querySelector("[data-order-row-total]"),
+      decreaseButton: item.querySelector("[data-order-decrease]"),
+      increaseButton: item.querySelector("[data-order-increase]"),
+      removeButton: item.querySelector("[data-order-remove]"),
+      initialQuantity: Number(
+        item
+          .querySelector("[data-order-quantity-value]")
+          ?.textContent?.trim() || 1,
+      ),
+      removed: false,
+    }),
+  );
+
+  if (!items.length || !countValue || !totalValue || !summaryPanel) {
+    return;
+  }
+
+  const state = {
+    showEmptyState: false,
+  };
+
+  function formatCurrency(value) {
+    return new Intl.NumberFormat("uk-UA").format(value) + " грн";
+  }
+
+  function formatCount(quantity) {
+    const suffix =
+      quantity === 1
+        ? "товар"
+        : quantity >= 2 && quantity <= 4
+          ? "товари"
+          : "товарів";
+    return `${quantity} ${suffix}`;
+  }
+
+  function getActiveItems() {
+    return items.filter((item) => !item.removed);
+  }
+
+  function syncFormState(totalUnits, totalPrice) {
+    if (quantityField) {
+      quantityField.value = String(totalUnits);
+    }
+
+    if (totalField) {
+      totalField.value = String(totalPrice);
+    }
+
+    if (productField) {
+      const productNames = getActiveItems()
+        .map((item) => item.name)
+        .join(", ");
+      productField.value = productNames;
+      productField.disabled = productNames === "";
+    }
+
+    if (submitButton) {
+      submitButton.disabled = totalUnits === 0;
+    }
+
+    if (footerText) {
+      footerText.textContent =
+        totalUnits === 0 ? emptyFooterText : defaultFooterText;
+    }
+  }
+
+  function render() {
+    const activeItems = getActiveItems();
+    const totalUnits = activeItems.reduce(
+      (sum, item) => sum + item.initialQuantity,
+      0,
+    );
+    const totalPrice = activeItems.reduce(
+      (sum, item) => sum + item.initialQuantity * item.unitPrice,
+      0,
+    );
+    const showEmptyOnly = state.showEmptyState && activeItems.length === 0;
+    const hideEntireSummary = !state.showEmptyState && activeItems.length === 0;
+
+    items.forEach((item) => {
+      const rowTotal = item.initialQuantity * item.unitPrice;
+
+      item.quantityValue.textContent = String(item.initialQuantity);
+      item.rowTotalValue.textContent = formatCurrency(rowTotal);
+      item.element.toggleAttribute("hidden", item.removed);
+      item.decreaseButton.disabled = item.removed || item.initialQuantity <= 1;
+      item.increaseButton.disabled = item.removed;
+      item.removeButton.disabled = item.removed;
+    });
+
+    countValue.textContent = formatCount(totalUnits);
+    totalValue.textContent = formatCurrency(totalPrice);
+
+    head?.toggleAttribute("hidden", activeItems.length === 0);
+    summaryPanel.toggleAttribute("hidden", activeItems.length === 0);
+
+    if (emptyState) {
+      emptyState.hidden = !showEmptyOnly;
+    }
+
+    summary.classList.toggle("request-product--empty", showEmptyOnly);
+
+    summary.toggleAttribute("hidden", hideEntireSummary);
+
+    syncFormState(totalUnits, totalPrice);
+  }
+
+  function clearOrder(showEmptyState) {
+    items.forEach((item) => {
+      item.removed = true;
+    });
+    state.showEmptyState = showEmptyState;
+    render();
+  }
+
+  items.forEach((item) => {
+    item.decreaseButton?.addEventListener("click", () => {
+      if (item.removed) {
+        return;
+      }
+
+      item.initialQuantity = Math.max(1, item.initialQuantity - 1);
+      render();
+    });
+
+    item.increaseButton?.addEventListener("click", () => {
+      if (item.removed) {
+        return;
+      }
+
+      item.initialQuantity += 1;
+      render();
+    });
+
+    item.removeButton?.addEventListener("click", () => {
+      item.removed = true;
+      state.showEmptyState = getActiveItems().length === 0;
+      render();
+    });
+  });
+
+  clearButton?.addEventListener("click", () => {
+    clearOrder(true);
+  });
+
+  refreshButton?.addEventListener("click", () => {
+    items.forEach((item, index) => {
+      item.removed = false;
+      item.initialQuantity = index === 2 ? 2 : 1;
+    });
+    state.showEmptyState = false;
+
+    render();
+  });
+
+  render();
+}
+
+function setupMobileMenu() {
+  const headers = document.querySelectorAll(".header");
+
+  if (!headers.length) {
+    return;
+  }
+
+  const mobileQuery = window.matchMedia("(max-width: 48rem)");
+
+  headers.forEach((header, index) => {
+    const menuButton = header.querySelector(".header__action--menu");
+    const menuPanel = header.querySelector(".header__bottom");
+    const menuLinks = header.querySelectorAll(".header__nav-link");
+
+    if (!menuButton || !menuPanel) {
+      return;
+    }
+
+    const panelId = menuPanel.id || `header-menu-${index + 1}`;
+
+    menuPanel.id = panelId;
+    menuButton.setAttribute("aria-controls", panelId);
+    menuButton.setAttribute("aria-expanded", "false");
+    header.classList.add("header--menu-ready");
+
+    function closeMenu() {
+      header.classList.remove("header--menu-open");
+      menuButton.setAttribute("aria-expanded", "false");
+    }
+
+    function openMenu() {
+      header.classList.add("header--menu-open");
+      menuButton.setAttribute("aria-expanded", "true");
+    }
+
+    function syncMenuState() {
+      if (!mobileQuery.matches) {
+        closeMenu();
+      }
+    }
+
+    menuButton.addEventListener("click", () => {
+      if (!mobileQuery.matches) {
+        return;
+      }
+
+      const isOpen = header.classList.contains("header--menu-open");
+
+      if (isOpen) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    menuLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        closeMenu();
+      });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        closeMenu();
+      }
+    });
+
+    if (typeof mobileQuery.addEventListener === "function") {
+      mobileQuery.addEventListener("change", syncMenuState);
+    } else {
+      mobileQuery.addListener(syncMenuState);
+    }
+
+    syncMenuState();
+  });
+}
+
+setupMobileMenu();
 setupCatalogViewToggle();
 document.querySelectorAll(".price-filter").forEach(setupPriceFilter);
 setupProductGallery();
 setupRequestForm();
+setupOrderSummary();

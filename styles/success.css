@@ -1,0 +1,130 @@
+.success-page {
+  position: relative;
+  overflow: hidden;
+}
+
+.success-page::before,
+.success-page::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+.success-page::before {
+  top: 11%;
+  right: 10%;
+  width: 15rem;
+  height: 15rem;
+  background: radial-gradient(
+    circle,
+    rgba(212, 175, 55, 0.08),
+    transparent 68%
+  );
+  filter: blur(10px);
+}
+
+.success-page::after {
+  left: 8%;
+  bottom: 13%;
+  width: 18rem;
+  height: 18rem;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.08), transparent 68%);
+  filter: blur(12px);
+}
+
+.success-page__section {
+  display: grid;
+  min-height: 100svh;
+  padding-block: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.success-page__container {
+  display: grid;
+  place-items: center;
+}
+
+.success-page__panel {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  width: min(100%, 40rem);
+  padding: clamp(2rem, 4vw, 3.1rem);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: calc(var(--radius-lg) + 0.35rem);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), transparent 38%),
+    rgba(17, 24, 39, 0.78);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  backdrop-filter: blur(14px);
+}
+
+.success-page__accent {
+  width: 4.5rem;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.9),
+    transparent
+  );
+}
+
+.success-page__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 50%;
+  color: var(--color-premium);
+  background: rgba(212, 175, 55, 0.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.success-page__icon svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.success-page__title {
+  margin-bottom: 0;
+  max-width: 14ch;
+  font-size: clamp(1.7rem, 3.5vw, 2.8rem);
+  line-height: 1;
+}
+
+.success-page__text {
+  margin-bottom: 0;
+  max-width: 34ch;
+  color: var(--color-text-muted);
+  font-size: clamp(1rem, 1.8vw, 1.08rem);
+}
+
+.success-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  padding-top: 0.4rem;
+}
+
+@media (max-width: 48rem) {
+  .success-page__panel {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .success-page__actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .success-page__actions .button {
+    width: 100%;
+  }
+}

@@ -19,6 +19,7 @@
               class="header__action header__action--menu"
               type="button"
               aria-label="Відкрити меню навігації"
+              aria-expanded="false"
             >
               <span class="header__action-icon" aria-hidden="true">
                 <svg
@@ -160,9 +161,12 @@
       <main class="page__main">
         <section
           class="page__section section-spacing--compact"
-          aria-label="Каталог товарів"
+          aria-labelledby="catalog-page-title"
         >
           <div class="catalog-page__container container">
+            <h1 id="catalog-page-title" class="visually-hidden">
+              Каталог товарів
+            </h1>
             <div class="catalog-page__layout">
               <aside class="catalog-page__sidebar">
                 <div class="catalog-sidebar">
@@ -221,17 +225,29 @@
                       </div>
                       <div class="filter-group__body">
                         <div class="price-filter__inputs">
+                          <label
+                            class="visually-hidden"
+                            for="catalog-price-min"
+                          >
+                            Мінімальна ціна
+                          </label>
                           <input
+                            id="catalog-price-min"
                             class="price-filter__input input"
                             type="number"
                             value="1000"
-                            aria-label="Мінімальна ціна"
                           />
+                          <label
+                            class="visually-hidden"
+                            for="catalog-price-max"
+                          >
+                            Максимальна ціна
+                          </label>
                           <input
+                            id="catalog-price-max"
                             class="price-filter__input input"
                             type="number"
                             value="5000"
-                            aria-label="Максимальна ціна"
                           />
                         </div>
                         <div class="price-filter__range">
@@ -244,23 +260,35 @@
                               class="price-filter__range-progress"
                               aria-hidden="true"
                             ></div>
+                            <label
+                              class="visually-hidden"
+                              for="catalog-price-range-min"
+                            >
+                              Мінімальна ціна на повзунку
+                            </label>
                             <input
+                              id="catalog-price-range-min"
                               class="price-filter__range-input price-filter__range-input--min"
                               type="range"
                               min="0"
                               max="10000"
                               step="100"
                               value="1000"
-                              aria-label="Мінімальна ціна на повзунку"
                             />
+                            <label
+                              class="visually-hidden"
+                              for="catalog-price-range-max"
+                            >
+                              Максимальна ціна на повзунку
+                            </label>
                             <input
+                              id="catalog-price-range-max"
                               class="price-filter__range-input price-filter__range-input--max"
                               type="range"
                               min="0"
                               max="10000"
                               step="100"
                               value="5000"
-                              aria-label="Максимальна ціна на повзунку"
                             />
                           </div>
                         </div>
@@ -311,6 +339,9 @@
 
                   <div class="catalog-toolbar__sort">
                     <div class="sort-control">
+                      <label class="visually-hidden" for="catalog-sort">
+                        Сортування товарів
+                      </label>
                       <select
                         class="sort-control__select"
                         id="catalog-sort"
@@ -335,6 +366,7 @@
                       <span class="product-card__badge">НОВИНКА</span>
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Кросівки для бігу"
                       >
                         БІГ
@@ -373,6 +405,7 @@
                       >
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Рукавички для тренувань"
                       >
                         ЗАЛ
@@ -405,6 +438,7 @@
                       <span class="product-card__badge">АКЦІЯ</span>
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Туристичний рюкзак"
                       >
                         ТУР
@@ -437,7 +471,11 @@
 
                   <article class="product-card product-card--grid">
                     <div class="product-card__media">
-                      <div class="product-card__image" aria-label="Велошолом">
+                      <div
+                        class="product-card__image"
+                        role="img"
+                        aria-label="Велошолом"
+                      >
                         ВЕЛО
                       </div>
                     </div>
@@ -468,6 +506,7 @@
                       <span class="product-card__badge">ХІТ</span>
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Пляшка для води"
                       >
                         HYDRO
@@ -501,6 +540,7 @@
                       <span class="product-card__badge">НОВИНКА</span>
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Фітнес-резинки"
                       >
                         FIT
@@ -539,6 +579,7 @@
                       <span class="product-card__badge">АКЦІЯ</span>
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Туристичний рюкзак"
                       >
                         ТУР
@@ -573,6 +614,7 @@
                       >
                       <div
                         class="product-card__image"
+                        role="img"
                         aria-label="Кросівки для бігу"
                       >
                         БІГ
@@ -601,7 +643,11 @@
 
                   <article class="product-card product-card--list">
                     <div class="product-card__media">
-                      <div class="product-card__image" aria-label="Велошолом">
+                      <div
+                        class="product-card__image"
+                        role="img"
+                        aria-label="Велошолом"
+                      >
                         ВЕЛО
                       </div>
                     </div>

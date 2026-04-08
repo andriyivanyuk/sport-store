@@ -18,13 +18,16 @@
           aria-labelledby="not-found-title"
         >
           <div class="not-found-page__container container">
-            <div class="not-found-page__panel">
+            <section
+              class="not-found-page__panel"
+              aria-describedby="not-found-description not-found-note"
+            >
               <span class="not-found-page__accent" aria-hidden="true"></span>
               <p class="not-found-page__code">404</p>
               <h1 id="not-found-title" class="not-found-page__title">
                 СТОРІНКУ НЕ ЗНАЙДЕНО
               </h1>
-              <p class="not-found-page__text">
+              <p id="not-found-description" class="not-found-page__text">
                 Можливо, сторінку було переміщено, видалено або посилання
                 некоректне.
               </p>
@@ -38,11 +41,11 @@
                 >
               </div>
 
-              <p class="not-found-page__note">
+              <p id="not-found-note" class="not-found-page__note">
                 Скористайтеся навігацією або пошуком, щоб знайти потрібний
                 товар.
               </p>
-            </div>
+            </section>
           </div>
         </section>
       </main>

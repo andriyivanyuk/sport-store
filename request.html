@@ -19,6 +19,7 @@
               class="header__action header__action--menu"
               type="button"
               aria-label="Відкрити меню навігації"
+              aria-expanded="false"
             >
               <span class="header__action-icon" aria-hidden="true">
                 <svg
@@ -183,73 +184,381 @@
               aria-labelledby="request-page-title"
             >
               <div class="request-page__intro-main">
-                <p class="section-subtitle accent-text">Замовлення товару</p>
                 <h1 id="request-page-title" class="request-page__title">
                   ОФОРМЛЕННЯ ЗАМОВЛЕННЯ
                 </h1>
-                <p class="request-page__lead">
-                  Ви оформлюєте замовлення на вибрану модель без зайвих кроків.
-                  Менеджер підтвердить деталі, допоможе з вибором і погодить
-                  спосіб отримання після контакту з вами.
-                </p>
-              </div>
-
-              <div class="request-page__intro-note">
-                <p class="request-page__intro-note-title">Формат замовлення</p>
-                <ul class="request-page__intro-list">
-                  <li>без онлайн-оплати на цьому етапі</li>
-                  <li>уточнення наявності та розміру перед підтвердженням</li>
-                  <li>доставка узгоджується під ваш сценарій отримання</li>
-                </ul>
               </div>
             </section>
 
             <section
               class="request-product"
               aria-labelledby="request-product-title"
+              data-order-summary
             >
-              <div class="request-product__media">
-                <img
-                  class="request-product__image"
-                  src="./assets/images/product/sprint-motion-01.png"
-                  alt="Кросівки Sprint Motion"
-                  width="800"
-                  height="600"
-                />
+              <div class="request-product__head" aria-hidden="true">
+                <span
+                  class="request-product__head-cell request-product__head-cell--product"
+                >
+                  Товар
+                </span>
+                <span class="request-product__head-cell">Ціна</span>
+                <span class="request-product__head-cell">Кількість</span>
+                <span class="request-product__head-cell">Сума</span>
+                <span
+                  class="request-product__head-cell request-product__head-cell--remove"
+                >
+                  Видалити
+                </span>
               </div>
 
-              <div class="request-product__content">
-                <p class="request-product__eyebrow accent-text">
-                  Бігове взуття
-                </p>
-                <h2 id="request-product-title" class="request-product__title">
-                  Кросівки Sprint Motion
-                </h2>
-                <div class="request-product__price">
-                  <span class="request-product__price-old">5 490 грн</span>
-                  <span class="request-product__price-current">4 790 грн</span>
+              <div
+                class="request-product__item"
+                data-order-item
+                data-order-name="Кросівки Sprint Motion"
+                data-order-unit-price="4790"
+              >
+                <div
+                  class="request-product__cell request-product__cell--product"
+                >
+                  <div class="request-product__media">
+                    <img
+                      class="request-product__image"
+                      src="./assets/images/product/sprint-motion-01.png"
+                      alt="Кросівки Sprint Motion, головне фото товару для оформлення замовлення"
+                      width="800"
+                      height="600"
+                    />
+                  </div>
+
+                  <div class="request-product__content">
+                    <h2
+                      id="request-product-title"
+                      class="request-product__title"
+                    >
+                      Кросівки Sprint Motion
+                    </h2>
+                  </div>
+                </div>
+
+                <div class="request-product__cell request-product__cell--price">
+                  <span class="request-product__cell-label">Ціна</span>
+                  <div class="request-product__price">
+                    <span class="request-product__price-old">5 490 грн</span>
+                    <span class="request-product__price-current"
+                      >4 790 грн</span
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="request-product__cell request-product__cell--quantity"
+                >
+                  <span class="request-product__cell-label">Кількість</span>
+                  <div
+                    class="request-product__quantity"
+                    aria-label="Керування кількістю товару"
+                  >
+                    <button
+                      class="request-product__quantity-button"
+                      type="button"
+                      aria-label="Зменшити кількість"
+                      data-order-decrease
+                    >
+                      -
+                    </button>
+                    <span
+                      class="request-product__quantity-value"
+                      data-order-quantity-value
+                      aria-live="polite"
+                      >1</span
+                    >
+                    <button
+                      class="request-product__quantity-button"
+                      type="button"
+                      aria-label="Збільшити кількість"
+                      data-order-increase
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <div class="request-product__cell request-product__cell--sum">
+                  <span class="request-product__cell-label">Сума</span>
+                  <span class="request-product__row-total" data-order-row-total>
+                    4 790 грн
+                  </span>
+                </div>
+
+                <div
+                  class="request-product__cell request-product__cell--remove"
+                >
+                  <button
+                    class="request-product__remove"
+                    type="button"
+                    aria-label="Видалити товар із замовлення"
+                    data-order-remove
+                  >
+                    ×
+                  </button>
                 </div>
               </div>
 
-              <div class="request-product__note">
-                <p class="request-product__note-title">Що далі</p>
-                <p class="request-product__note-text">
-                  Менеджер зв'яжеться з вами для уточнення деталей,
-                  підтвердження наявності та способу отримання товару.
-                </p>
+              <div
+                class="request-product__item"
+                data-order-item
+                data-order-name="Кросівки Court Velocity"
+                data-order-unit-price="5290"
+              >
+                <div
+                  class="request-product__cell request-product__cell--product"
+                >
+                  <div class="request-product__media">
+                    <img
+                      class="request-product__image"
+                      src="./assets/images/product/sprint-motion-02.png"
+                      alt="Кросівки Court Velocity, фото товару для оформлення замовлення"
+                      width="800"
+                      height="600"
+                    />
+                  </div>
+
+                  <div class="request-product__content">
+                    <h2 class="request-product__title">
+                      Кросівки Court Velocity
+                    </h2>
+                  </div>
+                </div>
+
+                <div class="request-product__cell request-product__cell--price">
+                  <span class="request-product__cell-label">Ціна</span>
+                  <div class="request-product__price">
+                    <span class="request-product__price-old">5 890 грн</span>
+                    <span class="request-product__price-current"
+                      >5 290 грн</span
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="request-product__cell request-product__cell--quantity"
+                >
+                  <span class="request-product__cell-label">Кількість</span>
+                  <div
+                    class="request-product__quantity"
+                    aria-label="Керування кількістю товару"
+                  >
+                    <button
+                      class="request-product__quantity-button"
+                      type="button"
+                      aria-label="Зменшити кількість"
+                      data-order-decrease
+                    >
+                      -
+                    </button>
+                    <span
+                      class="request-product__quantity-value"
+                      data-order-quantity-value
+                      aria-live="polite"
+                      >1</span
+                    >
+                    <button
+                      class="request-product__quantity-button"
+                      type="button"
+                      aria-label="Збільшити кількість"
+                      data-order-increase
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <div class="request-product__cell request-product__cell--sum">
+                  <span class="request-product__cell-label">Сума</span>
+                  <span class="request-product__row-total" data-order-row-total>
+                    5 290 грн
+                  </span>
+                </div>
+
+                <div
+                  class="request-product__cell request-product__cell--remove"
+                >
+                  <button
+                    class="request-product__remove"
+                    type="button"
+                    aria-label="Видалити товар із замовлення"
+                    data-order-remove
+                  >
+                    ×
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="request-product__item"
+                data-order-item
+                data-order-name="Кросівки Urban Track Pro"
+                data-order-unit-price="4390"
+              >
+                <div
+                  class="request-product__cell request-product__cell--product"
+                >
+                  <div class="request-product__media">
+                    <img
+                      class="request-product__image"
+                      src="./assets/images/product/sprint-motion-03.png"
+                      alt="Кросівки Urban Track Pro, фото товару для оформлення замовлення"
+                      width="800"
+                      height="600"
+                    />
+                  </div>
+
+                  <div class="request-product__content">
+                    <h2 class="request-product__title">
+                      Кросівки Urban Track Pro
+                    </h2>
+                  </div>
+                </div>
+
+                <div class="request-product__cell request-product__cell--price">
+                  <span class="request-product__cell-label">Ціна</span>
+                  <div class="request-product__price">
+                    <span class="request-product__price-old">4 990 грн</span>
+                    <span class="request-product__price-current"
+                      >4 390 грн</span
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="request-product__cell request-product__cell--quantity"
+                >
+                  <span class="request-product__cell-label">Кількість</span>
+                  <div
+                    class="request-product__quantity"
+                    aria-label="Керування кількістю товару"
+                  >
+                    <button
+                      class="request-product__quantity-button"
+                      type="button"
+                      aria-label="Зменшити кількість"
+                      data-order-decrease
+                    >
+                      -
+                    </button>
+                    <span
+                      class="request-product__quantity-value"
+                      data-order-quantity-value
+                      aria-live="polite"
+                      >2</span
+                    >
+                    <button
+                      class="request-product__quantity-button"
+                      type="button"
+                      aria-label="Збільшити кількість"
+                      data-order-increase
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <div class="request-product__cell request-product__cell--sum">
+                  <span class="request-product__cell-label">Сума</span>
+                  <span class="request-product__row-total" data-order-row-total>
+                    8 780 грн
+                  </span>
+                </div>
+
+                <div
+                  class="request-product__cell request-product__cell--remove"
+                >
+                  <button
+                    class="request-product__remove"
+                    type="button"
+                    aria-label="Видалити товар із замовлення"
+                    data-order-remove
+                  >
+                    ×
+                  </button>
+                </div>
+              </div>
+
+              <div class="request-product__summary" data-order-summary-panel>
+                <div class="request-product__summary-meta">
+                  <p class="request-product__summary-line">
+                    <span class="request-product__summary-label">Позицій</span>
+                    <span
+                      class="request-product__summary-value"
+                      data-order-count
+                      >4 товари</span
+                    >
+                  </p>
+                  <p class="request-product__summary-line">
+                    <span class="request-product__summary-label"
+                      >Загальна сума</span
+                    >
+                    <span
+                      class="request-product__summary-total"
+                      data-order-total
+                      >18 860 грн</span
+                    >
+                  </p>
+                </div>
+
+                <div class="request-product__summary-actions">
+                  <button
+                    class="request-product__summary-action"
+                    type="button"
+                    data-order-clear
+                  >
+                    Очистити
+                  </button>
+                  <button
+                    class="request-product__summary-action"
+                    type="button"
+                    data-order-refresh
+                  >
+                    Оновити
+                  </button>
+                </div>
+              </div>
+
+              <div class="request-product__empty" data-order-empty hidden>
+                <div class="request-product__empty-inner">
+                  <h2 class="request-product__empty-title">
+                    ВАШЕ ЗАМОВЛЕННЯ ПОРОЖНЄ
+                  </h2>
+                  <a class="request-product__empty-link" href="./catalog.html">
+                    Перейти в каталог
+                  </a>
+                </div>
               </div>
             </section>
 
             <form
               class="request-form"
-              action="#"
-              method="post"
+              action="./success.html"
+              method="get"
               data-request-form
             >
               <input
                 type="hidden"
                 name="product"
-                value="Кросівки Sprint Motion"
+                value="Кросівки Sprint Motion, Кросівки Court Velocity, Кросівки Urban Track Pro"
+                data-order-product-field
+              />
+              <input
+                type="hidden"
+                name="quantity"
+                value="4"
+                data-order-quantity-field
+              />
+              <input
+                type="hidden"
+                name="total"
+                value="18860"
+                data-order-total-field
               />
 
               <section
@@ -257,12 +566,11 @@
                 aria-labelledby="request-customer-title"
               >
                 <div class="request-form__section-header">
-                  <p class="section-subtitle accent-text">Замовлення товару</p>
                   <h2
                     id="request-customer-title"
                     class="request-form__section-title"
                   >
-                    КОМУ ПЕРЕДЗВОНИТИ
+                    КОНТАКТИ
                   </h2>
                 </div>
 
@@ -322,12 +630,11 @@
                 aria-describedby="request-delivery-description"
               >
                 <div class="request-form__section-header">
-                  <p class="section-subtitle accent-text">Спосіб отримання</p>
                   <legend
                     id="request-delivery-title"
                     class="request-form__section-title"
                   >
-                    ЯК ОРГАНІЗУВАТИ ДОСТАВКУ
+                    ДОСТАВКА
                   </legend>
                 </div>
 
@@ -335,8 +642,7 @@
                   id="request-delivery-description"
                   class="request-delivery__description"
                 >
-                  Оберіть сценарій отримання. Після цього форма покаже тільки ті
-                  поля, які реально потрібні для вашого замовлення.
+                  Оберіть зручний варіант отримання.
                 </p>
 
                 <div class="request-delivery__options">
@@ -355,8 +661,7 @@
                           >Нова Пошта</span
                         >
                         <span class="request-delivery__choice-text"
-                          >Окремі поля для міста та відділення, підготовлені під
-                          майбутню API-інтеграцію.</span
+                          >Місто та відділення окремими полями.</span
                         >
                       </span>
                     </span>
@@ -376,12 +681,17 @@
                           >Інша служба доставки</span
                         >
                         <span class="request-delivery__choice-text"
-                          >Для Meest та інших сервісів з ручним введенням назви
-                          служби й адреси отримання.</span
+                          >Назва служби та адреса отримання вручну.</span
                         >
                       </span>
                     </span>
                   </label>
+                </div>
+
+                <div class="request-delivery__details-heading">
+                  <h3 class="request-delivery__details-title">
+                    ДЕТАЛІ ДОСТАВКИ
+                  </h3>
                 </div>
 
                 <div class="request-delivery__panels">
@@ -404,9 +714,7 @@
                           data-delivery-required="true"
                           data-np-city
                         />
-                        <p class="form-field__hint">
-                          Окреме поле під майбутній пошук міста через API.
-                        </p>
+                        <p class="form-field__hint">Вкажіть місто отримання.</p>
                       </div>
 
                       <div
@@ -428,8 +736,7 @@
                           disabled
                         />
                         <p class="form-field__hint" data-np-branch-hint>
-                          Поле відділення активується після введення міста, щоб
-                          підкреслити залежність для майбутньої інтеграції.
+                          Поле стане активним після введення міста.
                         </p>
                       </div>
                     </div>
@@ -507,12 +814,11 @@
                 aria-labelledby="request-comment-title"
               >
                 <div class="request-form__section-header">
-                  <p class="section-subtitle accent-text">Побажання</p>
                   <h2
                     id="request-comment-title"
                     class="request-form__section-title"
                   >
-                    КОМЕНТАР ДО ЗАМОВЛЕННЯ
+                    КОМЕНТАР
                   </h2>
                 </div>
 
@@ -532,16 +838,16 @@
 
               <div class="request-form__footer">
                 <div class="request-form__actions">
-                  <button class="button button--primary" type="submit">
+                  <button
+                    class="button button--primary"
+                    type="submit"
+                    data-order-submit
+                  >
                     ЗАМОВИТИ
                   </button>
-                  <a class="button button--secondary" href="./product.html">
-                    ПОВЕРНУТИСЯ ДО ТОВАРУ
-                  </a>
                 </div>
                 <p class="request-form__footer-text">
-                  Після отримання форми ми зв'яжемося з вами для уточнення
-                  наявності, параметрів товару та фінального способу отримання.
+                  Менеджер підтвердить деталі замовлення після отримання заявки.
                 </p>
               </div>
             </form>
