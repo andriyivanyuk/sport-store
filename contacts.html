@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Контакти СпортМаркет: телефон, email, локація та форма для швидкого звернення."
+    />
+    <title>СпортМаркет | Контакти</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header__container container">
+          <div class="header__top">
+            <button
+              class="header__action header__action--menu"
+              type="button"
+              aria-label="Відкрити меню навігації"
+            >
+              <span class="header__action-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 7H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 17H20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <div class="header__brand">
+              <a
+                class="header__logo"
+                href="./index.html"
+                aria-label="СпортМаркет, перейти на головну"
+              >
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">СпортМаркет</span>
+              </a>
+            </div>
+
+            <div class="header__search">
+              <form class="header__search-form" action="#" role="search">
+                <label class="visually-hidden" for="contacts-search"
+                  >Пошук товарів</label
+                >
+                <input
+                  class="header__search-input"
+                  id="contacts-search"
+                  type="search"
+                  name="search"
+                  placeholder="Пошук екіпірування, взуття та аксесуарів"
+                />
+                <button
+                  class="header__search-button"
+                  type="submit"
+                  aria-label="Запустити пошук"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="6.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M16 16L20 20"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+
+            <div class="header__actions" aria-label="Дії в шапці сайту">
+              <a
+                class="header__action"
+                href="./request.html"
+                aria-label="Список замовлень"
+              >
+                <span class="header__action-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3.5 5H6L8.2 15H17.2L19.5 8H7.1"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="10" cy="18.5" r="1.2" fill="currentColor" />
+                    <circle cx="16.5" cy="18.5" r="1.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="header__action-badge">1</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="header__bottom">
+            <nav class="header__nav" aria-label="Основна навігація">
+              <ul class="header__nav-list">
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./request.html"
+                    >Підбір товару</a
+                  >
+                </li>
+                <li class="header__nav-item">
+                  <a class="header__nav-link" href="./about.html">Про нас</a>
+                </li>
+                <li class="header__nav-item">
+                  <a
+                    class="header__nav-link"
+                    href="./contacts.html"
+                    aria-current="page"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main class="page__main">
+        <section class="page__section section-spacing--compact contacts-page">
+          <div class="contacts-page__container container">
+            <nav class="contacts-page__breadcrumbs" aria-label="Хлібні крихти">
+              <a class="contacts-page__breadcrumb-link" href="./index.html"
+                >Головна</a
+              >
+              <span
+                class="contacts-page__breadcrumb-separator"
+                aria-hidden="true"
+                >/</span
+              >
+              <span class="contacts-page__breadcrumb-current">Контакти</span>
+            </nav>
+
+            <section
+              class="contacts-page__hero"
+              aria-labelledby="contacts-page-title"
+            >
+              <p class="section-subtitle accent-text">Контакти</p>
+              <h1 id="contacts-page-title" class="contacts-page__title">
+                КОНТАКТИ
+              </h1>
+              <p class="contacts-page__lead">
+                Ми на зв’язку, щоб допомогти з вибором та замовленням
+              </p>
+            </section>
+
+            <section
+              class="contacts-page__layout"
+              aria-label="Контактна інформація та форма"
+            >
+              <div class="contacts-page__info-column">
+                <div class="contacts-info">
+                  <article class="contacts-info__item">
+                    <div class="contacts-info__icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M7 4.5H10L11.5 8L9.5 9.5C10.35 11.25 11.75 12.65 13.5 13.5L15 11.5L18.5 13V16C18.5 16.83 17.83 17.5 17 17.5H15.75C9.54 17.5 4.5 12.46 4.5 6.25V5C4.5 4.17 5.17 3.5 6 3.5H7V4.5Z"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </div>
+                    <div class="contacts-info__content">
+                      <p class="contacts-info__label">Телефон</p>
+                      <a class="contacts-info__value" href="tel:+380671112233"
+                        >+380 67 111 22 33</a
+                      >
+                    </div>
+                  </article>
+
+                  <article class="contacts-info__item">
+                    <div class="contacts-info__icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M4 6.5H20V17.5H4V6.5Z"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                        />
+                        <path
+                          d="M5.5 8L12 12.5L18.5 8"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </div>
+                    <div class="contacts-info__content">
+                      <p class="contacts-info__label">Email</p>
+                      <a
+                        class="contacts-info__value"
+                        href="mailto:info@sportmarket.ua"
+                        >info@sportmarket.ua</a
+                      >
+                    </div>
+                  </article>
+
+                  <article class="contacts-info__item">
+                    <div class="contacts-info__icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 20C15.5 16.6 18 13.86 18 10.5C18 7.46 15.54 5 12.5 5C9.46 5 7 7.46 7 10.5C7 13.86 9.5 16.6 13 20"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <circle
+                          cx="12.5"
+                          cy="10.5"
+                          r="1.8"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                        />
+                      </svg>
+                    </div>
+                    <div class="contacts-info__content">
+                      <p class="contacts-info__label">Локація</p>
+                      <p class="contacts-info__value">Київ, Україна</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="contacts-note">
+                  <p class="contacts-note__text">
+                    Менеджер зв’яжеться з вами найближчим часом для уточнення
+                    деталей.
+                  </p>
+                </div>
+
+                <div class="contacts-map" aria-label="Локація">
+                  <div class="contacts-map__placeholder">
+                    <span class="contacts-map__eyebrow">Локація</span>
+                    <p class="contacts-map__title">Київ, Україна</p>
+                    <p class="contacts-map__text">Карта буде доступна тут.</p>
+                  </div>
+                </div>
+              </div>
+
+              <section
+                class="contacts-form"
+                aria-labelledby="contacts-form-title"
+              >
+                <div class="contacts-form__header">
+                  <p class="section-subtitle accent-text">Напишіть нам</p>
+                  <h2 id="contacts-form-title" class="contacts-form__title">
+                    ШВИДКЕ ЗВЕРНЕННЯ
+                  </h2>
+                </div>
+
+                <form class="contacts-form__body" action="#" method="post">
+                  <div class="form-field">
+                    <label class="form-field__label" for="contacts-name"
+                      >Ім’я</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="contacts-name"
+                      name="name"
+                      type="text"
+                      placeholder="Ваше ім’я"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-field__label" for="contacts-phone"
+                      >Телефон</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="contacts-phone"
+                      name="phone"
+                      type="tel"
+                      placeholder="+380 XX XXX XX XX"
+                      autocomplete="tel"
+                      inputmode="tel"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-field__label" for="contacts-email"
+                      >Email</label
+                    >
+                    <input
+                      class="form-field__control input"
+                      id="contacts-email"
+                      name="email"
+                      type="email"
+                      placeholder="info@sportmarket.ua"
+                      autocomplete="email"
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-field__label" for="contacts-message"
+                      >Повідомлення</label
+                    >
+                    <textarea
+                      class="form-field__control textarea"
+                      id="contacts-message"
+                      name="message"
+                      rows="5"
+                      placeholder="Коротко опишіть, чим можемо допомогти."
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div class="contacts-form__actions">
+                    <button class="button button--primary" type="submit">
+                      НАДІСЛАТИ
+                    </button>
+                  </div>
+                </form>
+              </section>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__container container">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <a class="footer__logo" href="./index.html">СпортМаркет</a>
+              <p class="footer__text">
+                Магазин спортивного одягу, взуття та екіпірування з допомогою у
+                виборі. Допомагаємо швидко знайти потрібний товар і підібрати
+                рішення під ваші задачі.
+              </p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навігація в підвалі сайту">
+              <p class="footer__nav-title">Навігація</p>
+              <ul class="footer__nav-list">
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./catalog.html">Каталог</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./request.html"
+                    >Замовлення товару</a
+                  >
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./about.html">Про нас</a>
+                </li>
+                <li class="footer__nav-item">
+                  <a class="footer__nav-link" href="./contacts.html"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+
+            <div class="footer__contacts">
+              <p class="footer__contacts-title">Контакти</p>
+              <ul class="footer__contacts-list">
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="tel:+380671112233"
+                    >+380 67 111 22 33</a
+                  >
+                </li>
+                <li class="footer__contacts-item">
+                  <a class="footer__nav-link" href="mailto:hello@sportmarket.ua"
+                    >hello@sportmarket.ua</a
+                  >
+                </li>
+                <li class="footer__contacts-item">Київ, Україна</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p class="footer__copy">
+              © 2026 СпортМаркет. Спортивні товари та допомога з вибором.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

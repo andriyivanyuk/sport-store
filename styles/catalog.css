@@ -11,7 +11,7 @@
 
 .catalog-page__sidebar {
   position: sticky;
-  top: 7.5rem;
+  top: calc(9rem + var(--space-sm));
   width: 100%;
   max-width: 18rem;
 }
@@ -211,14 +211,12 @@
 .catalog-pagination__link--active {
   color: #f8fafc;
   border-color: rgba(212, 175, 55, 0.24);
-  background: linear-gradient(
-    180deg,
-    var(--color-accent-strong),
-    var(--color-accent)
-  );
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), transparent 42%),
+    linear-gradient(180deg, #1a2a4f, #162443 58%, #121d36);
   box-shadow:
-    inset 0 0 0 1px rgba(212, 175, 55, 0.18),
-    var(--shadow-accent);
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 0.7rem 1.5rem rgba(7, 13, 25, 0.22);
 }
 
 .catalog-pagination__link--next {
@@ -228,6 +226,18 @@
   color: var(--color-text);
   border-color: var(--color-border);
   background: rgba(255, 255, 255, 0.03);
+}
+
+.catalog-pagination__link--active:hover,
+.catalog-pagination__link--active:focus-visible,
+.catalog-pagination__link--next:hover,
+.catalog-pagination__link--next:focus-visible {
+  border-color: rgba(212, 175, 55, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 0 0 1px rgba(212, 175, 55, 0.08),
+    0 0.85rem 1.7rem rgba(7, 13, 25, 0.24),
+    0 0 1rem rgba(212, 175, 55, 0.08);
 }
 
 .catalog-pagination__dots {
